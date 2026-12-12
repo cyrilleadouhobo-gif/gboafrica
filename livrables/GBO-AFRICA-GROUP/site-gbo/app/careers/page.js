@@ -78,13 +78,13 @@ const JOB_ICONS = {
       <path d="M6 11v4c0 1.5 2.7 3 6 3s6-1.5 6-3v-4" />
     </>
   ),
-  shield: (
+  chart: <path d="M4 19V9M11 19V4M18 19v-7" />,
+  laptop: (
     <>
-      <path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z" />
-      <path d="M9 12l2 2 4-4" />
+      <rect x="3" y="4" width="18" height="12" rx="1.5" />
+      <path d="M2 20h20" />
     </>
   ),
-  chart: <path d="M4 19V9M11 19V4M18 19v-7" />,
 };
 
 // Couleurs discrètes par pôle (badges + filtres uniquement) pour repérer rapidement l'origine
@@ -94,7 +94,7 @@ const POLE_STYLE = {
   fitness: { fg: '#C6F202', bg: 'rgba(198,242,2,.12)', border: 'rgba(198,242,2,.4)' },
   academy: { fg: '#6FB1FF', bg: 'rgba(111,177,255,.12)', border: 'rgba(111,177,255,.4)' },
   events: { fg: '#FFA855', bg: 'rgba(255,168,85,.12)', border: 'rgba(255,168,85,.4)' },
-  security: { fg: '#FF6B6B', bg: 'rgba(255,107,107,.12)', border: 'rgba(255,107,107,.4)' },
+  technology: { fg: '#B388FF', bg: 'rgba(179,136,255,.12)', border: 'rgba(179,136,255,.4)' },
   groupe: { fg: '#c8c8c8', bg: 'rgba(255,255,255,.06)', border: 'rgba(255,255,255,.22)' },
 };
 
@@ -103,7 +103,7 @@ const FILTERS = [
   { key: 'fitness', label: 'GBÔ Fitness' },
   { key: 'academy', label: 'GBÔ Academy' },
   { key: 'events', label: 'GBÔ Events' },
-  { key: 'security', label: 'GBÔ Security' },
+  { key: 'technology', label: 'GBÔ Technology' },
   { key: 'groupe', label: 'Groupe' },
 ];
 

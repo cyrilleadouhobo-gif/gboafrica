@@ -62,10 +62,10 @@ const HOME_POLES = [
     photo: 'https://images.pexels.com/photos/30278406/pexels-photo-30278406.jpeg?auto=compress&cs=tinysrgb&w=800',
   },
   {
-    accent: 'SECURITY',
-    desc: 'Solutions de sécurité pour les événements, les espaces et les organisations.',
-    href: '/poles/security',
-    photo: 'https://images.pexels.com/photos/34585117/pexels-photo-34585117.jpeg?auto=compress&cs=tinysrgb&w=800',
+    accent: 'TECHNOLOGY',
+    desc: 'Digitalisation et solutions connectées pour le sport.',
+    href: '/poles/technology',
+    photo: '/images/images-site-GBÔ/GBÔ_tech.jpg',
   },
 ];
 

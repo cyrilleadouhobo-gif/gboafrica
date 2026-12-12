@@ -2,7 +2,7 @@ export const POLES = [
   { key: 'fitness', name: 'GBÔ Fitness', mono: 'F', tagline: 'Coaching personnalisé, sport santé, entreprise.', status: 'op', cta: 'Commencer' },
   { key: 'academy', name: 'GBÔ Academy', mono: 'A', tagline: 'Formation & certification des métiers du sport.', status: 'soon', cta: "Rejoindre la liste" },
   { key: 'events', name: 'GBÔ Events', mono: 'E', tagline: 'Événementiel sportif & bien-être.', status: 'soon', cta: "Rejoindre la liste" },
-  { key: 'security', name: 'GBÔ Security', mono: 'Se', tagline: 'Sécurité & encadrement des événements.', status: 'soon', cta: "Rejoindre la liste" },
+  { key: 'technology', name: 'GBÔ Technology', mono: 'T', tagline: 'Digitalisation des salles de sport, avec E-Gym.', status: 'op', cta: 'Découvrir' },
 ];
 
 // Icônes des lignes de fonctionnalités (voir POLE_DETAIL[*].features) — style cohérent avec
@@ -42,13 +42,6 @@ const ICONS = {
       <path d="M3 12h18M12 3c2.4 2.5 2.4 15.5 0 18M12 3c-2.4 2.5-2.4 15.5 0 18" />
     </>
   ),
-  shield: <path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z" />,
-  building: (
-    <>
-      <path d="M4 21V7l8-4 8 4v14" />
-      <path d="M9 21v-6h6v6" />
-    </>
-  ),
   gear: (
     <>
       <circle cx="12" cy="12" r="3.2" />
@@ -60,6 +53,20 @@ const ICONS = {
       <circle cx="12" cy="12" r="9" />
       <circle cx="12" cy="12" r="5" />
       <circle cx="12" cy="12" r="1" />
+    </>
+  ),
+  // Mêmes tracés que GYM_SOLUTION_POINTS (app/page.js, section E-Gym) — cohérence visuelle
+  // entre la vignette d'accueil et la page du pôle.
+  card: (
+    <>
+      <rect x="2" y="5" width="20" height="14" rx="2" />
+      <path d="M2 10h20" />
+    </>
+  ),
+  device: (
+    <>
+      <rect x="7" y="2" width="10" height="20" rx="2" />
+      <path d="M11 18h2" />
     </>
   ),
 };
@@ -104,18 +111,23 @@ export const POLE_DETAIL = {
       { label: 'Un sport plus dynamique en Afrique', icon: ICONS.globe },
     ],
   },
-  security: {
-    name: 'GBÔ Security',
-    headline: ['DES SOLUTIONS', 'DE SÉCURITÉ POUR', 'UN SPORT PLUS SÛR.'],
+  technology: {
+    name: 'GBÔ Technology',
+    headline: ['LA TECHNOLOGIE', 'AU SERVICE DU', 'SPORT'],
     heroText:
-      'GBÔ Security développe des solutions de sécurité adaptées aux événements, infrastructures et activités liées au sport, pour des environnements plus sûrs et plus sereins.',
-    corner: ['DES ESPACES', 'PLUS SÛRS', 'POUR UN SPORT', 'PLUS FORT.'],
-    photo: 'https://images.pexels.com/photos/34585117/pexels-photo-34585117.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      "GBÔ Technology est la division technologique de GBÔ Africa Group. Elle est exclusivement spécialisée dans le développement de solutions digitales, dans les technologies et l'innovation appliquées au secteur sportif.",
+    // Même photo que la vignette d'accueil (HOME_POLES dans app/page.js) — cohérence entre
+    // la carte et le hero du pôle.
+    photo: '/images/images-site-GBÔ/GBÔ_tech.jpg',
+    // Pôle déjà opérationnel (E-Gym existe en réel) — pointe vers l'app plutôt que vers le
+    // formulaire liste d'attente, voir le traitement conditionnel dans app/poles/[slug]/page.js.
+    externalUrl: 'https://saas-egym.vercel.app/',
+    externalLabel: 'Découvrir E-Gym',
     features: [
-      { label: "Sécurité d'événements", icon: ICONS.shield },
-      { label: "Protection d'infrastructures", icon: ICONS.building },
-      { label: 'Encadrement des activités', icon: ICONS.people },
-      { label: 'Des solutions adaptées au secteur sportif', icon: ICONS.gear },
+      { label: 'Suivi des membres', icon: ICONS.people },
+      { label: 'Paiements sécurisés', icon: ICONS.card },
+      { label: 'Statistiques en temps réel', icon: ICONS.chart },
+      { label: 'Accessible web & mobile', icon: ICONS.device },
     ],
   },
 };
