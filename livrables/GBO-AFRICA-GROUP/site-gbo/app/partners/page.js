@@ -55,9 +55,9 @@ export default function PartnersPage() {
         />
         <GlowBlobs />
         <div style={{ maxWidth: 1000, margin: '0 auto', position: 'relative' }}>
-          <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,6vw,54px);letter-spacing:-1.5px;max-width:16ch")}>Grandissons ensemble.</h1>
+          <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,6vw,54px);letter-spacing:-1.5px;max-width:16ch")}>Grandissons ensemble</h1>
           <p style={css('font-size:clamp(16px,2.2vw,20px);color:var(--muted,#c8c8c8);max-width:58ch;margin-top:20px;line-height:1.5')}>
-            Salles, marques, entreprises, institutions et professionnels de santé : construisons l&apos;écosystème du mouvement.
+            Salles, marques, entreprises, institutions et professionnels de santé : construisons l&apos;écosystème du mouvement
           </p>
         </div>
       </section>

@@ -132,14 +132,14 @@ export default function CareersPage() {
         <GlowBlobs />
         <div style={{ position: 'relative', maxWidth: 1160, margin: '0 auto' }}>
           <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(30px,6vw,56px);letter-spacing:-2px;line-height:1;max-width:16ch")}>
-            REJOIGNEZ <span style={{ color: 'var(--lime,#C6F202)' }}>GBÔ.</span>
+            REJOIGNEZ <span style={{ color: 'var(--lime,#C6F202)' }}>GBÔ</span>
           </h1>
           <p style={css("font-family:'Broaven';font-weight:700;font-size:clamp(17px,2.4vw,22px);margin-top:14px;max-width:32ch")}>
-            Des talents pour faire avancer le sport en Afrique.
+            Des talents pour faire avancer le sport en Afrique
           </p>
           <p style={css('font-size:15.5px;color:rgba(255,255,255,.75);max-width:56ch;margin-top:14px;line-height:1.55')}>
             Nous construisons une équipe engagée, compétente et passionnée pour développer nos solutions et avoir un impact durable sur le sport et le
-            bien-être en Afrique.
+            bien-être en Afrique
           </p>
           <div style={css('display:flex;flex-wrap:wrap;gap:clamp(20px,3vw,40px);margin-top:32px')}>
             {TRUST_POINTS.map((p) => (
@@ -283,7 +283,7 @@ export default function CareersPage() {
               </h2>
               <p style={css('font-size:14.5px;color:var(--muted,#8a8a8a);line-height:1.6;margin-bottom:24px')}>
                 Vous souhaitez rejoindre GBÔ mais aucun poste ne correspond actuellement ? Envoyez-nous votre candidature, nous la conservons pour de futures
-                opportunités.
+                opportunités
               </p>
               <Link
                 href="/careers/postuler"
@@ -304,7 +304,7 @@ export default function CareersPage() {
                 <div style={css("font-family:'Broaven';font-weight:700;font-size:clamp(18px,2.4vw,24px);line-height:1.2")}>
                   DES TALENTS
                   <br />
-                  POUR UN IMPACT <span style={{ color: 'var(--lime,#C6F202)' }}>DURABLE.</span>
+                  POUR UN IMPACT <span style={{ color: 'var(--lime,#C6F202)' }}>DURABLE</span>
                 </div>
               </div>
             </div>

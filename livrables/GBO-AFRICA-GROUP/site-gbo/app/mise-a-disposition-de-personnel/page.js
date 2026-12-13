@@ -7,7 +7,7 @@ import { pageMetadata } from '../../lib/site.js';
 
 export const metadata = pageMetadata({
   title: 'Mise à disposition de personnel — GBÔ AFRICA GROUP',
-  description: 'Du coach sportif au responsable de salle, GBÔ vous permet de disposer de profils sélectionnés selon vos besoins.',
+  description: 'Du coach sportif au responsable de salle, GBÔ vous permet de disposer de profils sélectionnés selon vos besoins',
   path: '/mise-a-disposition-de-personnel',
 });
 
@@ -53,13 +53,13 @@ const TRUST_POINTS = [
 const PROFILES = [
   {
     name: 'Coach sportif',
-    desc: 'Pour encadrer, motiver et accompagner vos adhérents au quotidien.',
+    desc: 'Pour encadrer, motiver et accompagner vos adhérents au quotidien',
     levels: ['Junior', 'Confirmé', 'Senior / Expert'],
     photo: COACH_PHOTO,
   },
   {
     name: 'Gérant / Responsable de salle',
-    desc: 'Pour assurer la gestion opérationnelle et le bon fonctionnement de votre établissement.',
+    desc: 'Pour assurer la gestion opérationnelle et le bon fonctionnement de votre établissement',
     levels: ['Junior', 'Confirmé', 'Senior'],
     photo: MANAGER_PHOTO,
   },
@@ -68,7 +68,7 @@ const PROFILES = [
 const SERVICE_STEPS = [
   {
     t: 'Recrutement',
-    d: 'Recherche et sélection des profils adaptés.',
+    d: 'Recherche et sélection des profils adaptés',
     icon: (
       <>
         <circle cx="11" cy="11" r="7" />
@@ -78,7 +78,7 @@ const SERVICE_STEPS = [
   },
   {
     t: 'Contractualisation',
-    d: 'Gestion des contrats et des démarches associées.',
+    d: 'Gestion des contrats et des démarches associées',
     icon: (
       <>
         <path d="M7 3h8l4 4v14H7z" />
@@ -88,7 +88,7 @@ const SERVICE_STEPS = [
   },
   {
     t: 'Mise à disposition',
-    d: 'Affectation du personnel dans votre salle.',
+    d: 'Affectation du personnel dans votre salle',
     icon: (
       <>
         <circle cx="9" cy="8" r="3" />
@@ -100,7 +100,7 @@ const SERVICE_STEPS = [
   },
   {
     t: 'Suivi',
-    d: 'Accompagnement et suivi du personnel dans la durée.',
+    d: 'Accompagnement et suivi du personnel dans la durée',
     icon: (
       <>
         <path d="M4 19V9M11 19V4M18 19v-7" />
@@ -110,10 +110,10 @@ const SERVICE_STEPS = [
 ];
 
 const HOW_IT_WORKS = [
-  { n: '01', t: 'Vous nous présentez votre besoin', d: 'Vous nous indiquez le profil recherché et les conditions.' },
-  { n: '02', t: 'GBÔ recherche et sélectionne les profils', d: 'Nous identifions et évaluons les candidats adaptés.' },
-  { n: '03', t: 'Vous validez le profil', d: 'Vous choisissez le profil qui correspond à votre besoin.' },
-  { n: '04', t: 'GBÔ organise la mise à disposition et assure le suivi', d: 'Nous gérons les étapes finales et restons à vos côtés.' },
+  { n: '01', t: 'Vous nous présentez votre besoin', d: 'Vous nous indiquez le profil recherché et les conditions' },
+  { n: '02', t: 'GBÔ recherche et sélectionne les profils', d: 'Nous identifions et évaluons les candidats adaptés' },
+  { n: '03', t: 'Vous validez le profil', d: 'Vous choisissez le profil qui correspond à votre besoin' },
+  { n: '04', t: 'GBÔ organise la mise à disposition et assure le suivi', d: 'Nous gérons les étapes finales et restons à vos côtés' },
 ];
 
 export default function MiseADispositionDePersonnelPage() {
@@ -125,10 +125,10 @@ export default function MiseADispositionDePersonnelPage() {
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:clamp(32px,5vw,64px);align-items:center')}>
             <div>
               <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(30px,6.5vw,58px);letter-spacing:-2px;line-height:1;max-width:16ch")}>
-                RENFORCEZ VOTRE <span style={{ color: '#C6F202' }}>ÉQUIPE.</span>
+                RENFORCEZ VOTRE <span style={{ color: '#C6F202' }}>ÉQUIPE</span>
               </h1>
               <p style={css('font-size:clamp(16px,2.2vw,20px);color:rgba(255,255,255,.8);max-width:56ch;margin-top:20px;line-height:1.5')}>
-                Nous recrutons et mettons à votre disposition des profils adaptés aux besoins de votre salle, tout en assurant leur gestion et leur suivi.
+                Nous recrutons et mettons à votre disposition des profils adaptés aux besoins de votre salle, tout en assurant leur gestion et leur suivi
               </p>
               <Link
                 href="/contact"
@@ -164,12 +164,12 @@ export default function MiseADispositionDePersonnelPage() {
                 Les profils dont votre salle a besoin
               </div>
               <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,4.5vw,40px);letter-spacing:-1px;line-height:1.1")}>
-                Des experts pour faire avancer votre salle.
+                Des experts pour faire avancer votre salle
               </h2>
             </div>
             <p style={css('font-size:15.5px;color:var(--muted,#8a8a8a);line-height:1.6')}>
               Du coach sportif au responsable de salle, GBÔ vous permet de disposer de profils sélectionnés selon vos besoins et les exigences de votre
-              établissement.
+              établissement
             </p>
           </div>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px')}>
@@ -226,14 +226,14 @@ export default function MiseADispositionDePersonnelPage() {
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:clamp(20px,4vw,40px);align-items:end;margin-bottom:34px')}>
             <div>
               <div style={css('font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--lime,#C6F202);font-weight:600;margin-bottom:14px')}>
-                Vous avez le besoin, nous gérons le reste.
+                Vous avez le besoin, nous gérons le reste
               </div>
               <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,4.5vw,40px);letter-spacing:-1px;line-height:1.1")}>
-                Un service complet, pour une collaboration sereine.
+                Un service complet, pour une collaboration sereine
               </h2>
             </div>
             <p style={css('font-size:15.5px;color:var(--muted,#8a8a8a);line-height:1.6')}>
-              De la recherche du profil à son suivi, nous prenons en charge les principales étapes liées à la gestion du personnel mis à disposition.
+              De la recherche du profil à son suivi, nous prenons en charge les principales étapes liées à la gestion du personnel mis à disposition
             </p>
           </div>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:24px')}>
@@ -262,7 +262,7 @@ export default function MiseADispositionDePersonnelPage() {
             Comment ça marche ?
           </div>
           <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,4.5vw,40px);letter-spacing:-1px;margin-bottom:48px")}>
-            Un processus simple et efficace.
+            Un processus simple et efficace
           </h2>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:28px;text-align:left')}>
             {HOW_IT_WORKS.map((s, i) => (
@@ -302,10 +302,10 @@ export default function MiseADispositionDePersonnelPage() {
               Vous cherchez à renforcer votre équipe ?
             </div>
             <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,4.5vw,40px);letter-spacing:-1px;margin-bottom:16px;line-height:1.1")}>
-              Parlons de votre besoin.
+              Parlons de votre besoin
             </h2>
             <p style={css('font-size:15.5px;color:var(--muted,#8a8a8a);line-height:1.6')}>
-              Présentez-nous votre besoin et nous vous accompagnons dans la recherche des profils adaptés à votre salle de sport.
+              Présentez-nous votre besoin et nous vous accompagnons dans la recherche des profils adaptés à votre salle de sport
             </p>
           </div>
           <div style={{ textAlign: 'center' }}>

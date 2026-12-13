@@ -7,14 +7,14 @@ import { pageMetadata } from '../../lib/site.js';
 
 export const metadata = pageMetadata({
   title: 'À propos — GBÔ AFRICA GROUP',
-  description: 'GBÔ AFRICA GROUP est une entreprise spécialisée dans le développement de solutions dans le sport et le bien-être en Afrique.',
+  description: 'GBÔ AFRICA GROUP est une entreprise spécialisée dans le développement de solutions dans le sport et le bien-être en Afrique',
   path: '/about',
 });
 
 const ABOUT_VALUES = [
   {
     title: 'Accessibilité',
-    desc: 'Rendre les solutions plus accessibles et adaptées aux réalités des publics.',
+    desc: 'Rendre les solutions plus accessibles et adaptées aux réalités des publics',
     icon: (
       <>
         <circle cx="12" cy="8" r="4" />
@@ -24,12 +24,12 @@ const ABOUT_VALUES = [
   },
   {
     title: 'Excellence',
-    desc: 'Rechercher un niveau de qualité dans nos services et notre manière de travailler.',
+    desc: 'Rechercher un niveau de qualité dans nos services et notre manière de travailler',
     icon: <path d="M4 19V9M11 19V4M18 19v-7" />,
   },
   {
     title: 'Communauté',
-    desc: 'Créer des liens autour du sport, dans une dynamique collective.',
+    desc: 'Créer des liens autour du sport, dans une dynamique collective',
     icon: (
       <>
         <circle cx="9" cy="8" r="3" />
@@ -41,7 +41,7 @@ const ABOUT_VALUES = [
   },
   {
     title: 'Écoute',
-    desc: 'Comprendre les besoins avant de construire les solutions.',
+    desc: 'Comprendre les besoins avant de construire les solutions',
     icon: (
       <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
     ),
@@ -70,10 +70,10 @@ export default function AboutPage() {
           <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,6vw,54px);letter-spacing:-1.5px;line-height:1.02;max-width:14ch")}>
             NOUS FAISONS
             <br />
-            <span style={{ color: 'var(--lime,#C6F202)' }}>AVANCER LE SPORT.</span>
+            <span style={{ color: 'var(--lime,#C6F202)' }}>AVANCER LE SPORT</span>
           </h1>
           <p style={css('font-size:clamp(16px,2.2vw,20px);color:var(--muted,#c8c8c8);max-width:56ch;margin-top:20px;line-height:1.5')}>
-            GBÔ AFRICA GROUP est une entreprise spécialisée dans le développement de solutions dans le sport et le bien-être en Afrique.
+            GBÔ AFRICA GROUP est une entreprise spécialisée dans le développement de solutions dans le sport et le bien-être en Afrique
           </p>
           <Link
             href="/#poles"
@@ -118,7 +118,7 @@ export default function AboutPage() {
             <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,4vw,36px);letter-spacing:-1px;margin-bottom:18px")}>Notre mission</h2>
             <p style={css('font-size:16px;color:var(--muted,#c8c8c8);line-height:1.65')}>
               Développer des solutions accessibles et adaptées qui contribuent à la pratique, à la professionnalisation et au développement du sport en
-              Afrique.
+              Afrique
             </p>
           </div>
           <div style={{ position: 'relative', paddingLeft: 24, borderLeft: '2px solid var(--lime,#C6F202)' }}>
@@ -126,7 +126,7 @@ export default function AboutPage() {
               &ldquo;
             </span>
             <p style={css("font-family:'Broaven';font-weight:700;font-size:clamp(22px,3.2vw,32px);letter-spacing:-0.5px;line-height:1.2")}>
-              LE SPORT AU SERVICE D&apos;UN MEILLEUR DEMAIN.
+              LE SPORT AU SERVICE D&apos;UN MEILLEUR DEMAIN
             </p>
           </div>
         </div>
@@ -140,7 +140,7 @@ export default function AboutPage() {
               <span style={{ width: 22, height: 2, background: '#C6F202', display: 'inline-block' }} />
             </div>
             <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,4vw,36px);letter-spacing:-1px;margin-bottom:18px")}>Notre vision</h2>
-            <p style={css('font-size:16px;color:var(--muted,#c8c8c8);line-height:1.65')}>Devenir un acteur de référence du sport et du bien-être en Afrique.</p>
+            <p style={css('font-size:16px;color:var(--muted,#c8c8c8);line-height:1.65')}>Devenir un acteur de référence du sport et du bien-être en Afrique</p>
           </div>
           <div style={{ position: 'relative', aspectRatio: '4/3', borderRadius: 24, overflow: 'hidden', border: '1px solid var(--border,rgba(255,255,255,.1))' }}>
             <ImageSlot placeholder="Vision GBÔ" src="/images/hero-fitness/about-vision-bw.jpg" />
@@ -152,7 +152,7 @@ export default function AboutPage() {
             >
               PLUS LOIN
               <br />
-              POUR L&apos;AFRIQUE.
+              POUR L&apos;AFRIQUE
             </div>
           </div>
         </div>
@@ -204,7 +204,7 @@ export default function AboutPage() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
               <span style={{ width: 26, height: 2, background: '#C6F202', display: 'inline-block' }} />
-              <span style={css("font-family:'Broaven';font-weight:700;font-size:14px;letter-spacing:.5px;text-transform:uppercase")}>Nous faisons avancer le sport.</span>
+              <span style={css("font-family:'Broaven';font-weight:700;font-size:14px;letter-spacing:.5px;text-transform:uppercase")}>Nous faisons avancer le sport</span>
             </div>
           </div>
           <div style={{ position: 'relative', aspectRatio: '4/3', borderRadius: 24, overflow: 'hidden', border: '1px solid var(--border,rgba(255,255,255,.1))' }}>
@@ -226,7 +226,7 @@ export default function AboutPage() {
           <div style={css('font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--lime,#C6F202);font-weight:600;margin-bottom:14px')}>
             Envie d&apos;en savoir plus ?
           </div>
-          <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(30px,5vw,48px);letter-spacing:-1.5px;margin-bottom:28px")}>Parlons-en.</h2>
+          <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(30px,5vw,48px);letter-spacing:-1.5px;margin-bottom:28px")}>Parlons-en</h2>
           <Link
             href="/contact"
             className="btn-cta"

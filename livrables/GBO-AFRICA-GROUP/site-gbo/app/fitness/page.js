@@ -12,7 +12,7 @@ import { pageMetadata } from '../../lib/site.js';
 // ("coaching sportif à Abidjan") plutôt que le seul nom de la marque.
 export const metadata = pageMetadata({
   title: 'Coaching sportif à Abidjan | GBÔ Fitness',
-  description: 'Coaching à domicile, en salle ou en entreprise à Abidjan. Deux séances gratuites pour découvrir GBÔ.',
+  description: 'Coaching à domicile, en salle ou en entreprise à Abidjan. Deux séances gratuites pour découvrir GBÔ',
   path: '/fitness',
 });
 
@@ -172,10 +172,10 @@ export default function FitnessPage() {
             <br />
             PROGRESSEZ
             <br />
-            À VOTRE RYTHME.
+            À VOTRE RYTHME
           </h1>
           <p style={css('font-size:clamp(16px,2.2vw,20px);color:var(--muted,#c8c8c8);max-width:56ch;margin-top:20px;line-height:1.5')}>
-            Un accompagnement sportif adapté à vos objectifs, votre niveau et votre quotidien.
+            Un accompagnement sportif adapté à vos objectifs, votre niveau et votre quotidien
           </p>
           <Link
             href="#accompagnement"
@@ -208,10 +208,10 @@ export default function FitnessPage() {
               <div style={css('font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--lime,#C6F202);font-weight:600;margin-bottom:10px')}>
                 Deux façons de vous accompagner
               </div>
-              <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,4vw,36px);letter-spacing:-1px")}>Choisissez votre accompagnement.</h2>
+              <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,4vw,36px);letter-spacing:-1px")}>Choisissez votre accompagnement</h2>
             </div>
             <p style={css('font-size:14.5px;color:var(--muted,#8a8a8a);max-width:38ch;line-height:1.6')}>
-              Que vous soyez un particulier ou une entreprise, GBÔ vous propose des solutions adaptées à vos besoins.
+              Que vous soyez un particulier ou une entreprise, GBÔ vous propose des solutions adaptées à vos besoins
             </p>
           </div>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:18px')}>
@@ -228,7 +228,7 @@ export default function FitnessPage() {
                 <div style={css('font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted,#8a8a8a);font-weight:600;margin-bottom:8px')}>Pour moi</div>
                 <h2 style={css("font-family:'Broaven';font-weight:700;font-size:26px;margin-bottom:10px")}>Particulier</h2>
                 <p style={css('font-size:15px;color:var(--muted,#8a8a8a);line-height:1.5;margin-bottom:18px')}>
-                  Un coaching adapté à votre objectif, votre niveau et votre rythme.
+                  Un coaching adapté à votre objectif, votre niveau et votre rythme
                 </p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 8, flex: 1 }}>
                   {[
@@ -267,7 +267,7 @@ export default function FitnessPage() {
                 <div style={css('font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted,#8a8a8a);font-weight:600;margin-bottom:8px')}>Pour mes équipes</div>
                 <h2 style={css("font-family:'Broaven';font-weight:700;font-size:26px;margin-bottom:10px")}>Entreprise</h2>
                 <p style={css('font-size:15px;color:var(--muted,#8a8a8a);line-height:1.5;margin-bottom:18px')}>
-                  Des séances collectives encadrées pour intégrer davantage d&apos;activité physique dans la vie de vos collaborateurs.
+                  Des séances collectives encadrées pour intégrer davantage d&apos;activité physique dans la vie de vos collaborateurs
                 </p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 8, flex: 1 }}>
                   {['Séances collectives', 'Programme adapté à votre entreprise'].map((f) => (
@@ -296,10 +296,10 @@ export default function FitnessPage() {
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', maxWidth: 700, margin: '0 auto 40px' }}>
             <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,4vw,40px);letter-spacing:-1px;margin-bottom:16px")}>
-              GBÔ en mouvement.
+              GBÔ en mouvement
             </h2>
             <p style={css('font-size:16px;color:var(--muted,#8a8a8a);line-height:1.55')}>
-              Un aperçu de l&apos;énergie qu&apos;on met dans chaque séance.
+              Un aperçu de l&apos;énergie qu&apos;on met dans chaque séance
             </p>
           </div>
           <div data-video-shrink="">
@@ -312,7 +312,7 @@ export default function FitnessPage() {
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <div style={css('font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--lime,#C6F202);font-weight:600;margin-bottom:10px')}>Notre approche</div>
           <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,4.5vw,44px);letter-spacing:-1px;margin-bottom:40px")}>
-            Un accompagnement qui s&apos;adapte à vous.
+            Un accompagnement qui s&apos;adapte à vous
           </h2>
           <div data-stepsrow="" style={css('display:flex;align-items:flex-start;gap:10px')}>
             {METHOD_STEPS.flatMap((m, i) => [
@@ -368,7 +368,7 @@ export default function FitnessPage() {
                 Des coachs pour vos objectifs
               </div>
               <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,4vw,36px);letter-spacing:-1px")}>
-                Le bon accompagnement commence par le bon coach.
+                Le bon accompagnement commence par le bon coach
               </h2>
             </div>
           </div>
@@ -397,7 +397,7 @@ export default function FitnessPage() {
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <div style={css('text-align:center;max-width:640px;margin:0 auto 34px')}>
             <div style={css('font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--lime,#C6F202);font-weight:600;margin-bottom:10px')}>
-              Votre objectif. Notre accompagnement.
+              Votre objectif. Notre accompagnement
             </div>
             <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,4vw,36px);letter-spacing:-1px")}>Quel est votre objectif ?</h2>
           </div>
@@ -451,10 +451,10 @@ export default function FitnessPage() {
                 Prêt à commencer ?
               </div>
               <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,3.6vw,36px);letter-spacing:-1px;line-height:1.1;margin-bottom:14px")}>
-                Transformez vos objectifs en réalité.
+                Transformez vos objectifs en réalité
               </h2>
               <p style={css('font-size:15px;color:rgba(255,255,255,.75);line-height:1.55;margin-bottom:22px')}>
-                Choisissez votre accompagnement et présentez-nous votre objectif. GBÔ vous orientera vers la formule et le coach adaptés.
+                Choisissez votre accompagnement et présentez-nous votre objectif. GBÔ vous orientera vers la formule et le coach adaptés
               </p>
               <Link
                 href="/deux-seances-gratuites"

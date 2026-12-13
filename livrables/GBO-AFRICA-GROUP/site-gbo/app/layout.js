@@ -13,7 +13,7 @@ import { SITE_URL, SITE_NAME } from '../lib/site.js';
 // tapent réellement. On ajoute donc le terme de recherche principal devant, en gardant le
 // même thème que le H1 (audit du 27/10).
 const TITLE = 'Coaching sportif à Abidjan | GBÔ AFRICA GROUP';
-const DESCRIPTION = "Sport, fitness et bien-être accessibles à tous. Coaching personnalisé, méthode propriétaire, communauté GBÔ. Abidjan, Côte d'Ivoire.";
+const DESCRIPTION = "Sport, fitness et bien-être accessibles à tous. Coaching personnalisé, méthode propriétaire, communauté GBÔ. Abidjan, Côte d'Ivoire";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),

@@ -5,7 +5,7 @@ import { pageMetadata } from '../../lib/site.js';
 // Page jusqu'ici sans aucune metadata (audit du 27/10).
 export const metadata = pageMetadata({
   title: 'Contact — GBÔ AFRICA GROUP',
-  description: 'Une question, un projet ? Écrivez-nous ou contactez-nous sur WhatsApp, un conseiller GBÔ vous répond rapidement.',
+  description: 'Une question, un projet ? Écrivez-nous ou contactez-nous sur WhatsApp, un conseiller GBÔ vous répond rapidement',
   path: '/contact',
 });
 

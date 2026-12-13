@@ -18,7 +18,7 @@ function PostulerContent() {
           <div style={css('position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,0) 55%,rgba(5,5,5,.85) 100%)')} />
           <div style={{ position: 'absolute', left: 24, right: 24, bottom: 24 }}>
             <div style={css("font-family:'Broaven';font-weight:700;font-size:clamp(18px,2.4vw,24px);line-height:1.2")}>
-              DES TALENTS <span style={{ color: 'var(--lime,#C6F202)' }}>POUR UN IMPACT DURABLE.</span>
+              DES TALENTS <span style={{ color: 'var(--lime,#C6F202)' }}>POUR UN IMPACT DURABLE</span>
             </div>
           </div>
         </div>
@@ -33,7 +33,7 @@ function PostulerContent() {
             Votre candidature
           </h1>
           <p style={css('color:var(--muted,#8a8a8a);font-size:15px;margin-bottom:30px;line-height:1.5')}>
-            Un conseiller GBÔ revient vers vous rapidement.
+            Un conseiller GBÔ revient vers vous rapidement
           </p>
           <div
             style={css(

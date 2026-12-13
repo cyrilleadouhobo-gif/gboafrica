@@ -1,17 +1,17 @@
 export const VALUES = [
-  { n: '01', title: 'Accessibilité', desc: 'Le sport pour tous, partout, à chaque étape de la vie.' },
-  { n: '02', title: 'Excellence', desc: 'Un référentiel qualité exigeant sur chaque prestation.' },
-  { n: '03', title: 'Inclusion', desc: 'Des programmes adaptés à chaque profil et chaque besoin.' },
-  { n: '04', title: 'Proximité', desc: 'Un accompagnement humain, à domicile, en salle ou en entreprise.' },
-  { n: '05', title: 'Impact', desc: "Un mode de vie plus actif, plus sain, durablement." },
-  { n: '06', title: 'Communauté', desc: 'Un collectif qui motive, soutient et fait progresser.' },
+  { n: '01', title: 'Accessibilité', desc: 'Le sport pour tous, partout, à chaque étape de la vie' },
+  { n: '02', title: 'Excellence', desc: 'Un référentiel qualité exigeant sur chaque prestation' },
+  { n: '03', title: 'Inclusion', desc: 'Des programmes adaptés à chaque profil et chaque besoin' },
+  { n: '04', title: 'Proximité', desc: 'Un accompagnement humain, à domicile, en salle ou en entreprise' },
+  { n: '05', title: 'Impact', desc: "Un mode de vie plus actif, plus sain, durablement" },
+  { n: '06', title: 'Communauté', desc: 'Un collectif qui motive, soutient et fait progresser' },
 ];
 
 export const METHOD_STEPS = [
-  { n: '01', title: 'Évaluer', desc: 'Comprendre vos objectifs, votre niveau et vos besoins.' },
-  { n: '02', title: 'Construire', desc: 'Définir un programme adapté à votre situation.' },
-  { n: '03', title: 'Accompagner', desc: 'Mettre en œuvre les séances avec un coach sélectionné.' },
-  { n: '04', title: 'Suivre', desc: "Mesurer votre progression et ajuster l'accompagnement." },
+  { n: '01', title: 'Évaluer', desc: 'Comprendre vos objectifs, votre niveau et vos besoins' },
+  { n: '02', title: 'Construire', desc: 'Définir un programme adapté à votre situation' },
+  { n: '03', title: 'Accompagner', desc: 'Mettre en œuvre les séances avec un coach sélectionné' },
+  { n: '04', title: 'Suivre', desc: "Mesurer votre progression et ajuster l'accompagnement" },
 ];
 
 // `photo` = id Unsplash choisi à la main pour correspondre au profil (âge/genre/contexte),
@@ -60,7 +60,7 @@ export const ARTICLES = [
     pillar: 'Nutrition & Bien-être',
     read: '5 min',
     title: '7 habitudes simples pour mieux manger au quotidien',
-    excerpt: 'Des habitudes accessibles pour améliorer son alimentation au quotidien.',
+    excerpt: 'Des habitudes accessibles pour améliorer son alimentation au quotidien',
     // Photo fournie par Cyrille (salade).
     photo: '/images/blog/nutrition-salade.jpg',
     body: [
@@ -81,7 +81,7 @@ export const ARTICLES = [
     pillar: 'Entraînement & Éducation',
     read: '6 min',
     title: 'Sport et grossesse : les bons réflexes pour rester active',
-    excerpt: 'Ce que dit la prudence et comment un coach adapte chaque séance.',
+    excerpt: 'Ce que dit la prudence et comment un coach adapte chaque séance',
     photo: '/images/blog/prenatal.jpg',
     body: [
       { p: "La grossesse n'est pas une raison de tout arrêter. Bien encadrée, l'activité physique reste bénéfique à chaque trimestre, à condition d'adapter l'intensité et les mouvements." },
@@ -99,7 +99,7 @@ export const ARTICLES = [
     pillar: 'Sport & Société',
     read: '4 min',
     title: 'Faire bouger ses équipes : pourquoi le sport a sa place en entreprise',
-    excerpt: 'Les bénéfices et les clés pour intégrer davantage d’activité physique dans la vie professionnelle.',
+    excerpt: 'Les bénéfices et les clés pour intégrer davantage d’activité physique dans la vie professionnelle',
     // Photo fournie par Cyrille — logo "alto giro" (marque tierce) visible sur les sacs et
     // tapis au sol, signalé avant intégration ; gardée sur demande explicite.
     photo: '/images/blog/entreprise.jpg',
@@ -119,7 +119,7 @@ export const ARTICLES = [
     pillar: 'Transformation',
     read: '5 min',
     title: 'Après 60 ans : comment rester actif et en forme ?',
-    excerpt: 'Mobilité, force et régularité : les clés pour continuer à bouger.',
+    excerpt: 'Mobilité, force et régularité : les clés pour continuer à bouger',
     photo: '/images/blog/senior-actif.jpg',
     body: [
       { p: "Rester actif après 60 ans ne demande pas de viser la performance. Trois priorités suffisent pour construire un programme utile et sûr : l'équilibre, la force, la mobilité." },
@@ -136,7 +136,7 @@ export const ARTICLES = [
     pillar: 'Entraînement & Éducation',
     read: '7 min',
     title: 'Débuter la musculation sans se blesser',
-    excerpt: 'Les fondamentaux pour progresser durablement et sereinement.',
+    excerpt: 'Les fondamentaux pour progresser durablement et sereinement',
     photo: '/images/blog/musculation-debutant.jpg',
     body: [
       { p: "La musculation progresse vite quand les bases sont posées correctement dès le début. Voici les fondamentaux qui évitent les blessures et les faux départs." },
@@ -153,7 +153,7 @@ export const ARTICLES = [
     pillar: 'Nutrition & Bien-être',
     read: '4 min',
     title: 'Gérer le stress par le mouvement',
-    excerpt: "Comment l'activité physique régule l'humeur et le sommeil.",
+    excerpt: "Comment l'activité physique régule l'humeur et le sommeil",
     photo: '/images/blog/gestion-stress.jpg',
     body: [
       { p: "Le stress chronique s'installe souvent en silence, entre fatigue persistante et sommeil de moins bonne qualité. Le mouvement reste l'un des leviers les plus accessibles pour le réguler." },
@@ -170,7 +170,7 @@ export const ARTICLES = [
     pillar: 'Sport & Société',
     read: '6 min',
     title: 'Pourquoi le sport doit devenir un levier majeur en Afrique ?',
-    excerpt: "Une analyse des opportunités, des défis et des solutions pour faire du sport un moteur de développement.",
+    excerpt: "Une analyse des opportunités, des défis et des solutions pour faire du sport un moteur de développement",
     // Photo fournie par Cyrille — logo Nike (débardeur) et t-shirt "EFFECT" (marque tierce)
     // visibles, assumés sur demande explicite (voir échange du 19/10).
     photo: '/images/blog/sport-levier-afrique.jpg',
@@ -189,7 +189,7 @@ export const ARTICLES = [
     pillar: 'Métiers du Sport',
     read: '5 min',
     title: 'Travailler dans le sport : quels métiers pour construire sa carrière ?',
-    excerpt: 'Coaching, management, événementiel : découvrez les métiers qui font vivre l’écosystème sportif.',
+    excerpt: 'Coaching, management, événementiel : découvrez les métiers qui font vivre l’écosystème sportif',
     body: [
       { p: "Le métier de coach sportif est en train de se structurer en Afrique, porté par une demande croissante pour un accompagnement encadré plutôt qu'improvisé." },
       { h: 'Un métier en pleine structuration', p: "Longtemps informel, le coaching sportif gagne en reconnaissance à mesure que la demande pour un accompagnement sérieux et suivi progresse, notamment dans les grandes villes." },
@@ -205,7 +205,7 @@ export const ARTICLES = [
     pillar: 'Sport & Société',
     read: '7 min',
     title: 'Pourquoi pratiquer une activité physique régulièrement ?',
-    excerpt: "Les bienfaits de l'activité physique sur la santé physique et mentale, les recommandations de l'OMS et des conseils pratiques pour passer à l'action.",
+    excerpt: "Les bienfaits de l'activité physique sur la santé physique et mentale, les recommandations de l'OMS et des conseils pratiques pour passer à l'action",
     // Photo fournie par Cyrille — logo Jordan et marquage "Bismack Biyombo Foundation"
     // (événement hors GBÔ) visibles, assumés sur demande explicite (voir échange du 19/10).
     photo: '/images/blog/activite-physique-reguliere.jpeg',
@@ -293,7 +293,7 @@ export const ARTICLES = [
     pillar: 'Entraînement & Éducation',
     read: '8 min',
     title: 'Comment faire du sport régulièrement avec un emploi du temps chargé ?',
-    excerpt: "Des stratégies concrètes pour construire une routine sportive qui tient, même avec les contraintes du quotidien à Abidjan.",
+    excerpt: "Des stratégies concrètes pour construire une routine sportive qui tient, même avec les contraintes du quotidien à Abidjan",
     // Photo fournie par Cyrille (blog2.jpeg).
     photo: '/images/blog/sport-emploi-du-temps-charge.jpeg',
     body: [
@@ -450,7 +450,7 @@ export const NEWS_ITEMS = [
     // format large ailleurs sur la page).
     photoPosition: 'center 32%',
     title: 'GBÔ AFRICA GROUP dévoile sa plateforme digitale officielle',
-    excerpt: 'Une nouvelle étape dans le développement de l’écosystème GBÔ. Plus de services, plus de connexions, plus d’opportunités pour faire avancer le sport en Afrique.',
+    excerpt: 'Une nouvelle étape dans le développement de l’écosystème GBÔ. Plus de services, plus de connexions, plus d’opportunités pour faire avancer le sport en Afrique',
     facts: [
       { label: 'Statut', value: 'En ligne' },
       { label: 'Portée', value: 'Tout l’écosystème GBÔ' },
@@ -479,7 +479,7 @@ export const NEWS_ITEMS = [
     photo: '/images/news/bodje-fitness-card.jpeg',
     photoPosition: 'center 25%',
     title: 'GBÔ Fitness ouvre les inscriptions à Abidjan',
-    excerpt: 'Des programmes adaptés à tous les niveaux, encadrés par des coachs professionnels.',
+    excerpt: 'Des programmes adaptés à tous les niveaux, encadrés par des coachs professionnels',
     facts: [
       { label: 'Lieu', value: 'Abidjan' },
       { label: 'Formule découverte', value: '2 séances gratuites' },
@@ -524,11 +524,11 @@ export const JOBS = [
 ];
 
 export const GYM_ECOSYSTEM_ADVANTAGES = [
-  { icon: '💻', t: 'Digitalisation', d: 'Accédez à une offre préférentielle sur E-Gym, sous réserve des conditions négociées avec le partenaire.' },
-  { icon: '👥', t: 'Nouveaux clients', d: 'GBÔ peut orienter vers votre salle des personnes recherchant une solution de fitness dans votre zone.' },
-  { icon: '📍', t: 'Visibilité', d: 'Votre salle peut être référencée dans le réseau de partenaires GBÔ et être valorisée auprès de notre communauté.' },
-  { icon: '🤝', t: 'Opportunités commerciales', d: 'Participez aux campagnes, challenges et événements organisés par GBÔ.' },
-  { icon: '🏆', t: 'Communauté', d: "Intégrez un réseau de salles partageant une ambition commune autour du développement du fitness en Côte d'Ivoire." },
+  { icon: '💻', t: 'Digitalisation', d: 'Accédez à une offre préférentielle sur E-Gym, sous réserve des conditions négociées avec le partenaire' },
+  { icon: '👥', t: 'Nouveaux clients', d: 'GBÔ peut orienter vers votre salle des personnes recherchant une solution de fitness dans votre zone' },
+  { icon: '📍', t: 'Visibilité', d: 'Votre salle peut être référencée dans le réseau de partenaires GBÔ et être valorisée auprès de notre communauté' },
+  { icon: '🤝', t: 'Opportunités commerciales', d: 'Participez aux campagnes, challenges et événements organisés par GBÔ' },
+  { icon: '🏆', t: 'Communauté', d: "Intégrez un réseau de salles partageant une ambition commune autour du développement du fitness en Côte d'Ivoire" },
 ];
 
 // Salles déjà partenaires, affichées publiquement (repris de l'ancien site). Un seul
@@ -549,26 +549,26 @@ export const PARTNER_GYMS = [
 ];
 
 export const GYM_MANAGER_BENEFITS = [
-  { n: '1', t: 'Des prospects', d: 'Des clients recherchant une solution de fitness peuvent être orientés vers votre établissement.' },
-  { n: '2', t: 'Une solution de gestion', d: 'Bénéficiez de conditions préférentielles négociées sur E-Gym.' },
-  { n: '3', t: 'De la visibilité', d: 'Votre salle peut être intégrée au réseau GBÔ et présentée à notre communauté.' },
-  { n: '4', t: 'Des opportunités', d: 'Participez à des événements, challenges et opérations communes.' },
+  { n: '1', t: 'Des prospects', d: 'Des clients recherchant une solution de fitness peuvent être orientés vers votre établissement' },
+  { n: '2', t: 'Une solution de gestion', d: 'Bénéficiez de conditions préférentielles négociées sur E-Gym' },
+  { n: '3', t: 'De la visibilité', d: 'Votre salle peut être intégrée au réseau GBÔ et présentée à notre communauté' },
+  { n: '4', t: 'Des opportunités', d: 'Participez à des événements, challenges et opérations communes' },
 ];
 
 export const GYM_CHALLENGES = [
-  { t: 'Attirer', d: 'Générer de la visibilité et attirer de nouveaux prospects.' },
-  { t: 'Convertir', d: "Transformer l'intérêt en nouveaux adhérents." },
-  { t: 'Gérer', d: 'Structurer les adhérents, abonnements, paiements et activité.' },
-  { t: 'Fidéliser', d: 'Créer une expérience qui donne envie de rester.' },
-  { t: 'Renforcer', d: 'Disposer des bonnes compétences et ressources humaines.' },
-  { t: 'Développer', d: 'Créer de nouvelles opportunités de croissance.' },
+  { t: 'Attirer', d: 'Générer de la visibilité et attirer de nouveaux prospects' },
+  { t: 'Convertir', d: "Transformer l'intérêt en nouveaux adhérents" },
+  { t: 'Gérer', d: 'Structurer les adhérents, abonnements, paiements et activité' },
+  { t: 'Fidéliser', d: 'Créer une expérience qui donne envie de rester' },
+  { t: 'Renforcer', d: 'Disposer des bonnes compétences et ressources humaines' },
+  { t: 'Développer', d: 'Créer de nouvelles opportunités de croissance' },
 ];
 
 export const GYM_PILLARS = [
   {
     n: '01',
     lever: 'Gérer',
-    title: 'Pilotez votre salle avec plus de visibilité.',
+    title: 'Pilotez votre salle avec plus de visibilité',
     product: 'E-Gym',
     detail: 'Gestion des adhérents · Abonnements · Paiements · Dépenses · Stock · Statistiques',
     cta: 'Découvrir E-Gym',
@@ -577,38 +577,38 @@ export const GYM_PILLARS = [
   {
     n: '02',
     lever: 'Renforcer',
-    title: 'Les bonnes ressources au bon moment.',
+    title: 'Les bonnes ressources au bon moment',
     product: 'GBÔ Talent',
-    detail: 'Accédez à un réseau de coachs et de talents pour renforcer les capacités de votre salle.',
+    detail: 'Accédez à un réseau de coachs et de talents pour renforcer les capacités de votre salle',
     cta: 'Découvrir GBÔ Talent',
     href: '/poles/talent',
   },
   {
     n: '03',
     lever: 'Développer',
-    title: 'Donnez plus de visibilité à votre salle.',
+    title: 'Donnez plus de visibilité à votre salle',
     product: null,
-    detail: "GBÔ vous aide à gagner en visibilité, générer des opportunités d'acquisition et orienter des prospects vers les salles partenaires quand ça correspond à leur besoin.",
+    detail: "GBÔ vous aide à gagner en visibilité, générer des opportunités d'acquisition et orienter des prospects vers les salles partenaires quand ça correspond à leur besoin",
     cta: 'Développer ma salle',
     href: '/devenir-salle-partenaire',
   },
   {
     n: '04',
     lever: 'Animer',
-    title: "Créez une salle où l'on a envie de revenir.",
+    title: "Créez une salle où l'on a envie de revenir",
     product: null,
-    detail: "Challenges, événements, animations : on vous aide à créer des expériences qui renforcent l'engagement de vos adhérents.",
+    detail: "Challenges, événements, animations : on vous aide à créer des expériences qui renforcent l'engagement de vos adhérents",
     cta: 'Découvrir GBÔ Events',
     href: '/poles/events',
   },
 ];
 
 export const GYM_COMPLEMENTARY_SERVICES = [
-  { t: 'Formation', d: 'Développez les compétences de vos équipes.' },
-  { t: 'Marketing', d: 'Renforcez votre communication et votre visibilité.' },
-  { t: 'Nutrition', d: 'Ajoutez une dimension nutritionnelle à votre offre.' },
-  { t: 'Conseil', d: 'Bénéficiez d\'un accompagnement adapté à vos problématiques.' },
-  { t: 'Shop', d: 'Équipez votre salle et développez votre offre produits.' },
+  { t: 'Formation', d: 'Développez les compétences de vos équipes' },
+  { t: 'Marketing', d: 'Renforcez votre communication et votre visibilité' },
+  { t: 'Nutrition', d: 'Ajoutez une dimension nutritionnelle à votre offre' },
+  { t: 'Conseil', d: 'Bénéficiez d\'un accompagnement adapté à vos problématiques' },
+  { t: 'Shop', d: 'Équipez votre salle et développez votre offre produits' },
 ];
 
 export const GYM_HOW_IT_WORKS = [
@@ -619,10 +619,10 @@ export const GYM_HOW_IT_WORKS = [
 ];
 
 export const PARTNER_TYPES = [
-  { t: 'Salles de sport & espaces', d: 'Mettez vos infrastructures et vos services au service de l’écosystème GBÔ.' },
-  { t: 'Marques & équipements', d: 'Associez votre marque à nos activités, événements et communautés sportives.' },
-  { t: 'Entreprises & institutions', d: 'Construisons des programmes sportifs, bien-être et des initiatives adaptées à vos enjeux.' },
-  { t: 'Professionnels & experts', d: 'Intégrez notre réseau de professionnels et contribuez à l’accompagnement de notre communauté.' },
+  { t: 'Salles de sport & espaces', d: 'Mettez vos infrastructures et vos services au service de l’écosystème GBÔ' },
+  { t: 'Marques & équipements', d: 'Associez votre marque à nos activités, événements et communautés sportives' },
+  { t: 'Entreprises & institutions', d: 'Construisons des programmes sportifs, bien-être et des initiatives adaptées à vos enjeux' },
+  { t: 'Professionnels & experts', d: 'Intégrez notre réseau de professionnels et contribuez à l’accompagnement de notre communauté' },
 ];
 
 export const FAQ_GROUPS = [
@@ -676,19 +676,19 @@ export const FAQ_GROUPS = [
 ];
 
 export const NEXT_STEPS = [
-  { n: '5', t: 'Création du prospect', d: 'Votre demande entre automatiquement dans le CRM GBÔ (statut : Nouveau).' },
-  { n: '6', t: 'Qualification', d: 'Un conseiller vous rappelle pour affiner votre besoin et votre éligibilité.' },
-  { n: '7', t: 'Attribution du coach', d: 'Un coach est sélectionné selon sa compétence, sa zone et ses disponibilités.' },
-  { n: '8', t: 'Présentation du coach', d: 'Vous recevez la présentation et les coordonnées de votre coach.' },
-  { n: '9', t: 'Premier bilan', d: "Votre première séance / bilan a lieu, et l'accompagnement démarre." },
+  { n: '5', t: 'Création du prospect', d: 'Votre demande entre automatiquement dans le CRM GBÔ (statut : Nouveau)' },
+  { n: '6', t: 'Qualification', d: 'Un conseiller vous rappelle pour affiner votre besoin et votre éligibilité' },
+  { n: '7', t: 'Attribution du coach', d: 'Un coach est sélectionné selon sa compétence, sa zone et ses disponibilités' },
+  { n: '8', t: 'Présentation du coach', d: 'Vous recevez la présentation et les coordonnées de votre coach' },
+  { n: '9', t: 'Premier bilan', d: "Votre première séance / bilan a lieu, et l'accompagnement démarre" },
 ];
 
 export const PROFILE_CARDS = [
-  { key: 'adulte', label: 'Adulte', desc: 'Pour toute personne souhaitant améliorer sa condition physique, sa santé ou ses performances.' },
-  { key: 'femme', label: 'Femme', desc: 'Des programmes adaptés aux besoins spécifiques des femmes.' },
-  { key: 'enceinte', label: 'Femme enceinte', desc: 'Des séances conçues pour accompagner la grossesse en toute sécurité.' },
-  { key: 'maman', label: 'Nouvelle maman', desc: "Reprenez progressivement une activité physique après l'accouchement." },
-  { key: 'senior', label: 'Senior', desc: 'Restez actif, autonome et en bonne santé à chaque étape de la vie.' },
+  { key: 'adulte', label: 'Adulte', desc: 'Pour toute personne souhaitant améliorer sa condition physique, sa santé ou ses performances' },
+  { key: 'femme', label: 'Femme', desc: 'Des programmes adaptés aux besoins spécifiques des femmes' },
+  { key: 'enceinte', label: 'Femme enceinte', desc: 'Des séances conçues pour accompagner la grossesse en toute sécurité' },
+  { key: 'maman', label: 'Nouvelle maman', desc: "Reprenez progressivement une activité physique après l'accouchement" },
+  { key: 'senior', label: 'Senior', desc: 'Restez actif, autonome et en bonne santé à chaque étape de la vie' },
 ];
 
 const PROFILE_LABELS = { adulte: 'Adulte', femme: 'Femme', enceinte: 'Femme enceinte', maman: 'Nouvelle maman', senior: 'Senior' };

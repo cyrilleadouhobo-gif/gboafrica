@@ -7,7 +7,7 @@ import { pageMetadata } from '../../lib/site.js';
 
 export const metadata = pageMetadata({
   title: 'Avis clients — GBÔ AFRICA GROUP',
-  description: 'Découvrez les avis et témoignages des membres GBÔ sur leur accompagnement sportif.',
+  description: 'Découvrez les avis et témoignages des membres GBÔ sur leur accompagnement sportif',
   path: '/avis',
 });
 export const dynamic = 'force-dynamic';
@@ -32,7 +32,7 @@ export default async function ReviewsPage() {
         <GlowBlobs />
         <div style={{ maxWidth: 900, margin: '0 auto', position: 'relative' }}>
           <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,6vw,54px);letter-spacing:-1.5px;max-width:16ch")}>
-            Ce que vivent nos membres.
+            Ce que vivent nos membres
           </h1>
           {average ? (
             <div style={css('display:flex;align-items:center;gap:12px;margin-top:22px')}>
@@ -44,7 +44,7 @@ export default async function ReviewsPage() {
             </div>
           ) : (
             <p style={css('font-size:16px;color:var(--muted,#8a8a8a);margin-top:20px;max-width:56ch;line-height:1.5')}>
-              Le programme démarre, soyez la première ou le premier à partager votre expérience avec GBÔ AFRICA GROUP.
+              Le programme démarre, soyez la première ou le premier à partager votre expérience avec GBÔ AFRICA GROUP
             </p>
           )}
         </div>

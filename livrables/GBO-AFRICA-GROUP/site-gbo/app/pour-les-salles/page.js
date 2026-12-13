@@ -8,23 +8,23 @@ import { pageMetadata } from '../../lib/site.js';
 
 export const metadata = pageMetadata({
   title: 'Pour les salles — GBÔ accompagne les acteurs du fitness',
-  description: 'Simplifiez la gestion de votre salle et disposez des profils dont vous avez besoin pour développer votre activité.',
+  description: 'Simplifiez la gestion de votre salle et disposez des profils dont vous avez besoin pour développer votre activité',
   path: '/pour-les-salles',
 });
 
 const TWO_SOLUTIONS = [
   {
     label: 'E-Gym',
-    title: 'La gestion de votre salle, simplement.',
-    desc: "Centralisez la gestion de vos clients, abonnements, paiements, renouvellements, dépenses, stocks et indicateurs d'activité depuis une seule plateforme.",
+    title: 'La gestion de votre salle, simplement',
+    desc: "Centralisez la gestion de vos clients, abonnements, paiements, renouvellements, dépenses, stocks et indicateurs d'activité depuis une seule plateforme",
     cta: 'Découvrir E-Gym',
     href: 'https://saas-egym.vercel.app/',
     external: true,
   },
   {
     label: 'Mise à disposition de personnel',
-    title: 'Les profils dont votre salle a besoin.',
-    desc: 'Nous recrutons, sélectionnons et mettons à votre disposition des profils adaptés à votre activité, tout en prenant en charge leur gestion contractuelle, administrative et leur suivi.',
+    title: 'Les profils dont votre salle a besoin',
+    desc: 'Nous recrutons, sélectionnons et mettons à votre disposition des profils adaptés à votre activité, tout en prenant en charge leur gestion contractuelle, administrative et leur suivi',
     cta: 'Découvrir la solution',
     href: '/mise-a-disposition-de-personnel',
   },
@@ -48,7 +48,7 @@ export default function PourLesSallesPage() {
             VOTRE SALLE DE SPORT
           </h1>
           <p style={css('font-size:clamp(16px,2.2vw,20px);color:var(--muted,#c8c8c8);max-width:62ch;margin-top:20px;line-height:1.5')}>
-            Simplifiez la gestion de votre salle et disposez des profils dont vous avez besoin pour développer votre activité.
+            Simplifiez la gestion de votre salle et disposez des profils dont vous avez besoin pour développer votre activité
           </p>
           <div style={css('display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px')}>
             <a href="#piliers" className="btn-cta" style={css('padding:16px 28px;border-radius:12px;background:var(--lime,#C6F202);color:#000;font-weight:700;font-size:15px')}>
@@ -70,7 +70,7 @@ export default function PourLesSallesPage() {
           </h2>
           <p style={css('font-size:clamp(16px,2vw,19px);color:var(--muted,#8a8a8a);line-height:1.55')}>
             Chaque salle a ses propres besoins. Nous développons des solutions pour vous aider à mieux gérer votre activité et à disposer des ressources
-            nécessaires à son bon fonctionnement.
+            nécessaires à son bon fonctionnement
           </p>
         </div>
       </Reveal>
@@ -114,7 +114,7 @@ export default function PourLesSallesPage() {
             VOUS AVEZ UN BESOIN ?
           </h2>
           <p style={css('font-size:clamp(15px,2vw,18px);margin:16px auto 30px;max-width:52ch;opacity:.85;line-height:1.5')}>
-            Parlez-nous de votre salle. Nous vous orienterons vers la solution la plus adaptée à votre situation.
+            Parlez-nous de votre salle. Nous vous orienterons vers la solution la plus adaptée à votre situation
           </p>
           <Link
             href="/contact"

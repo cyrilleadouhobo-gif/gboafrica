@@ -1,8 +1,8 @@
 export const POLES = [
-  { key: 'fitness', name: 'GBÔ Fitness', mono: 'F', tagline: 'Coaching personnalisé, sport santé, entreprise.', status: 'op', cta: 'Commencer' },
-  { key: 'academy', name: 'GBÔ Academy', mono: 'A', tagline: 'Formation & certification des métiers du sport.', status: 'soon', cta: "Rejoindre la liste" },
-  { key: 'events', name: 'GBÔ Events', mono: 'E', tagline: 'Événementiel sportif & bien-être.', status: 'soon', cta: "Rejoindre la liste" },
-  { key: 'technology', name: 'GBÔ Technology', mono: 'T', tagline: 'Digitalisation des salles de sport, avec E-Gym.', status: 'op', cta: 'Découvrir' },
+  { key: 'fitness', name: 'GBÔ Fitness', mono: 'F', tagline: 'Coaching personnalisé, sport santé, entreprise', status: 'op', cta: 'Commencer' },
+  { key: 'academy', name: 'GBÔ Academy', mono: 'A', tagline: 'Formation & certification des métiers du sport', status: 'soon', cta: "Rejoindre la liste" },
+  { key: 'events', name: 'GBÔ Events', mono: 'E', tagline: 'Événementiel sportif & bien-être', status: 'soon', cta: "Rejoindre la liste" },
+  { key: 'technology', name: 'GBÔ Technology', mono: 'T', tagline: 'Digitalisation des salles de sport, avec E-Gym', status: 'op', cta: 'Découvrir' },
 ];
 
 // Icônes des lignes de fonctionnalités (voir POLE_DETAIL[*].features) — style cohérent avec
@@ -74,9 +74,9 @@ const ICONS = {
 export const POLE_DETAIL = {
   academy: {
     name: 'GBÔ Academy',
-    headline: ['SE FORMER', 'POUR FAIRE', 'AVANCER LE SPORT.'],
+    headline: ['SE FORMER', 'POUR FAIRE', 'AVANCER LE SPORT'],
     heroText:
-      'GBÔ Academy développe des formations destinées aux professionnels, futurs professionnels et acteurs du secteur sportif, avec une approche orientée vers les compétences et la pratique.',
+      'GBÔ Academy développe des formations destinées aux professionnels, futurs professionnels et acteurs du secteur sportif, avec une approche orientée vers les compétences et la pratique',
     photo: '/images/poles/academy-card.jpeg',
     features: [
       { label: 'Formations professionnelles', icon: ICONS.book },
@@ -87,9 +87,9 @@ export const POLE_DETAIL = {
   },
   talent: {
     name: 'GBÔ Talent',
-    headline: ['DÉTECTER ET FAIRE', 'GRANDIR LES TALENTS', 'SPORTIFS DE DEMAIN.'],
+    headline: ['DÉTECTER ET FAIRE', 'GRANDIR LES TALENTS', 'SPORTIFS DE DEMAIN'],
     heroText:
-      "GBÔ Talent identifiera et accompagnera les jeunes talents à fort potentiel, avec un suivi sportif, mental et éducatif structuré.",
+      "GBÔ Talent identifiera et accompagnera les jeunes talents à fort potentiel, avec un suivi sportif, mental et éducatif structuré",
     photo: stockPhotoUrl('team', 'talent-hero'),
     features: [
       { label: 'Détection de potentiel', icon: ICONS.target },
@@ -100,9 +100,9 @@ export const POLE_DETAIL = {
   },
   events: {
     name: 'GBÔ Events',
-    headline: ['DES EXPÉRIENCES QUI', 'RASSEMBLENT ET FONT', 'AVANCER LE SPORT.'],
+    headline: ['DES EXPÉRIENCES QUI', 'RASSEMBLENT ET FONT', 'AVANCER LE SPORT'],
     heroText:
-      'GBÔ Events conçoit et organise des événements sportifs, des challenges et des expériences qui rassemblent les communautés et valorisent la pratique sportive en Afrique.',
+      'GBÔ Events conçoit et organise des événements sportifs, des challenges et des expériences qui rassemblent les communautés et valorisent la pratique sportive en Afrique',
     photo: 'https://images.pexels.com/photos/30278406/pexels-photo-30278406.jpeg?auto=compress&cs=tinysrgb&w=1600',
     features: [
       { label: 'Événements sportifs', icon: ICONS.calendar },
@@ -115,7 +115,7 @@ export const POLE_DETAIL = {
     name: 'GBÔ Technology',
     headline: ['LA TECHNOLOGIE', 'AU SERVICE DU', 'SPORT'],
     heroText:
-      "GBÔ Technology est la division technologique de GBÔ Africa Group. Elle est exclusivement spécialisée dans le développement de solutions digitales, dans les technologies et l'innovation appliquées au secteur sportif.",
+      "GBÔ Technology est la division technologique de GBÔ Africa Group. Elle est exclusivement spécialisée dans le développement de solutions digitales, dans les technologies et l'innovation appliquées au secteur sportif",
     // Même photo que la vignette d'accueil (HOME_POLES dans app/page.js) — cohérence entre
     // la carte et le hero du pôle.
     photo: '/images/images-site-GBÔ/GBÔ_tech.jpg',

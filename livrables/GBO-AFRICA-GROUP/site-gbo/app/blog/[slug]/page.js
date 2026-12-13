@@ -81,7 +81,7 @@ export default async function ArticlePage({ params }) {
           >
             <div>
               <div style={css("font-family:'Broaven';font-weight:700;font-size:19px;margin-bottom:6px")}>Prêt à commencer ?</div>
-              <div style={css('font-size:14px;color:var(--muted,#8a8a8a)')}>Deux séances gratuites pour découvrir l&apos;expérience GBÔ.</div>
+              <div style={css('font-size:14px;color:var(--muted,#8a8a8a)')}>Deux séances gratuites pour découvrir l&apos;expérience GBÔ</div>
             </div>
             <Link
               href="/deux-seances-gratuites"
@@ -140,7 +140,7 @@ export default async function ArticlePage({ params }) {
           <div style={css('padding:22px;border-radius:16px;border:1px solid var(--border,rgba(255,255,255,.1));background:var(--glass,rgba(255,255,255,.03))')}>
             <div style={css("font-family:'Broaven';font-weight:700;font-size:16px;margin-bottom:8px")}>Prêt à commencer ?</div>
             <div style={css('font-size:13px;color:var(--muted,#8a8a8a);line-height:1.5;margin-bottom:16px')}>
-              Deux séances gratuites pour découvrir l&apos;expérience GBÔ.
+              Deux séances gratuites pour découvrir l&apos;expérience GBÔ
             </div>
             <Link
               href="/deux-seances-gratuites"

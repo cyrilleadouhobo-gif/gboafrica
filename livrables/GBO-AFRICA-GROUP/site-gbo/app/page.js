@@ -45,25 +45,25 @@ const TRUST_AVATARS = COACHES_PREVIEW.slice(0, 4);
 const HOME_POLES = [
   {
     accent: 'FITNESS',
-    desc: 'Coaching & accompagnement sportif.',
+    desc: 'Coaching & accompagnement sportif',
     href: '/fitness',
     photo: '/images/hero-fitness/home-pole-fitness-2.jpeg',
   },
   {
     accent: 'ACADEMY',
-    desc: 'Formation et développement des compétences dans les métiers du sport.',
+    desc: 'Formation et développement des compétences dans les métiers du sport',
     href: '/poles/academy',
     photo: '/images/poles/academy-card.jpeg',
   },
   {
     accent: 'EVENTS',
-    desc: "Conception, organisation et animation d'événements sportifs et d'expériences de marque.",
+    desc: "Conception, organisation et animation d'événements sportifs et d'expériences de marque",
     href: '/poles/events',
     photo: 'https://images.pexels.com/photos/30278406/pexels-photo-30278406.jpeg?auto=compress&cs=tinysrgb&w=800',
   },
   {
     accent: 'TECHNOLOGY',
-    desc: 'Digitalisation et solutions connectées pour le sport.',
+    desc: 'Digitalisation et solutions connectées pour le sport',
     href: '/poles/technology',
     photo: '/images/images-site-GBÔ/GBÔ_tech.jpg',
   },
@@ -160,12 +160,12 @@ const HOME_PARTNERS = [
   {
     name: 'Cabinet Médico-Nutrition SARL',
     logo: '/images/logos/cabinet-medico-nutrition.jpg',
-    desc: 'Le suivi nutritionnel proposé aux clients GBÔ est assuré par des professionnels de santé de ce cabinet partenaire.',
+    desc: 'Le suivi nutritionnel proposé aux clients GBÔ est assuré par des professionnels de santé de ce cabinet partenaire',
   },
   {
     name: 'BEST-GYM',
     logo: '/images/best-gym-mark.png',
-    desc: 'Salle de sport partenaire GBÔ, ouverte à nos pratiquants à Abidjan.',
+    desc: 'Salle de sport partenaire GBÔ, ouverte à nos pratiquants à Abidjan',
   },
 ];
 
@@ -225,10 +225,10 @@ export default function HomePage() {
         <div style={css('position:relative;max-width:1200px;margin:0 auto;width:100%;padding:0 clamp(20px,5vw,64px) clamp(56px,9vw,110px);pointer-events:none')}>
           <div style={{ pointerEvents: 'auto' }}>
             <h1 style={css("font-family:'Broaven',sans-serif;font-weight:700;font-size:clamp(30px,6.5vw,68px);line-height:1;letter-spacing:-2px;color:#fff;max-width:14ch;margin-top:clamp(16px,4vw,44px);animation:fadeUp .7s .05s both")}>
-              NOUS FAISONS AVANCER <span style={{ color: '#C6F202' }}>LE SPORT.</span>
+              NOUS FAISONS AVANCER <span style={{ color: '#C6F202' }}>LE SPORT</span>
             </h1>
             <p style={css("font-size:clamp(16px,2.2vw,21px);color:rgba(255,255,255,.82);max-width:56ch;margin-top:22px;line-height:1.5;animation:fadeUp .7s .12s both")}>
-              Des solutions concrètes pour accompagner celles et ceux qui pratiquent, développent et font vivre le sport.
+              Des solutions concrètes pour accompagner celles et ceux qui pratiquent, développent et font vivre le sport
             </p>
             <div style={css('display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;animation:fadeUp .7s .2s both')}>
               <Link
@@ -277,10 +277,10 @@ export default function HomePage() {
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', maxWidth: 700, margin: '0 auto 40px' }}>
             <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,4vw,40px);letter-spacing:-1px;margin-bottom:16px")}>
-              Découvrez GBÔ en images.
+              Découvrez GBÔ en images
             </h2>
             <p style={css('font-size:16px;color:var(--muted,#8a8a8a);line-height:1.55')}>
-              Une minute pour se donner envie de bouger et d&apos;offrir à votre corps ce qu&apos;il mérite.
+              Une minute pour se donner envie de bouger et d&apos;offrir à votre corps ce qu&apos;il mérite
             </p>
           </div>
           <div data-video-shrink="">
@@ -297,12 +297,12 @@ export default function HomePage() {
                 Nos pôles d&apos;activité
               </div>
               <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,4.5vw,44px);letter-spacing:-1px;line-height:1.1")}>
-                Un écosystème pour faire avancer <span style={{ color: 'var(--lime,#C6F202)' }}>le sport.</span>
+                Un écosystème pour faire avancer <span style={{ color: 'var(--lime,#C6F202)' }}>le sport</span>
               </h2>
             </div>
             <div>
               <p style={css('font-size:15.5px;color:var(--muted,#8a8a8a);line-height:1.6')}>
-                GBÔ AFRICA GROUP réunit plusieurs solutions pour rendre le sport plus accessible, plus structuré et plus impactant en Afrique.
+                GBÔ AFRICA GROUP réunit plusieurs solutions pour rendre le sport plus accessible, plus structuré et plus impactant en Afrique
               </p>
             </div>
           </div>
@@ -373,7 +373,7 @@ export default function HomePage() {
               <div style={css("font-family:'Broaven';font-weight:700;font-size:clamp(11px,1.1vw,15px);color:#fff;line-height:1.25")}>
                 L&apos;AFRIQUE
                 <br />
-                EN MOUVEMENT.
+                EN MOUVEMENT
               </div>
               <span style={{ display: 'inline-block', width: 22, height: 2, background: '#C6F202', marginTop: 6 }} />
             </div>
@@ -400,7 +400,7 @@ export default function HomePage() {
               </span>
               <div>
                 <div style={{ fontWeight: 700, fontSize: 13.5, color: '#fff' }}>E-Gym</div>
-                <div style={{ fontSize: 11.5, color: 'rgba(255,255,255,.7)' }}>La gestion de votre salle en toute simplicité.</div>
+                <div style={{ fontSize: 11.5, color: 'rgba(255,255,255,.7)' }}>La gestion de votre salle en toute simplicité</div>
               </div>
             </div>
           </div>
@@ -409,10 +409,10 @@ export default function HomePage() {
               Solution pour les salles
             </div>
             <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,4.5vw,42px);letter-spacing:-1px;line-height:1.1;margin-bottom:16px")}>
-              Gérer votre salle <span style={{ color: 'var(--lime,#C6F202)' }}>plus simplement.</span>
+              Gérer votre salle <span style={{ color: 'var(--lime,#C6F202)' }}>plus simplement</span>
             </h2>
             <p style={css('font-size:15.5px;color:var(--muted,#8a8a8a);line-height:1.6;margin-bottom:24px')}>
-              E-Gym est une solution digitale complète conçue pour simplifier, centraliser et piloter votre activité.
+              E-Gym est une solution digitale complète conçue pour simplifier, centraliser et piloter votre activité
             </p>
             <div style={css('display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px')}>
               <Link
@@ -463,7 +463,7 @@ export default function HomePage() {
                 Nos partenaires
               </div>
               <p style={css('font-size:14.5px;color:var(--muted,#8a8a8a);line-height:1.6;max-width:34ch')}>
-                Des experts qui complètent notre accompagnement au quotidien.
+                Des experts qui complètent notre accompagnement au quotidien
               </p>
             </div>
             <div style={css('border-top:1px solid var(--border,rgba(255,255,255,.1))')}>
@@ -509,11 +509,11 @@ export default function HomePage() {
                   Devenir partenaire
                 </div>
                 <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,4.5vw,40px);letter-spacing:-1px;line-height:1.1;margin-bottom:16px")}>
-                  Construisons ensemble <span style={{ color: 'var(--lime,#C6F202)' }}>l&apos;écosystème du mouvement.</span>
+                  Construisons ensemble <span style={{ color: 'var(--lime,#C6F202)' }}>l&apos;écosystème du mouvement</span>
                 </h2>
                 <p style={css('font-size:15.5px;color:var(--muted,#8a8a8a);line-height:1.6;max-width:52ch')}>
                   Salles de sport, marques, entreprises, institutions et professionnels : construisons ensemble des initiatives qui font avancer le sport et
-                  le bien-être en Afrique.
+                  le bien-être en Afrique
                 </p>
               </div>
               <div data-partnercards="" style={{ gridArea: 'cards', ...css('display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px') }}>
@@ -555,7 +555,7 @@ export default function HomePage() {
                   Devenir partenaire →
                 </Link>
                 <div style={css('margin-top:22px;font-size:11.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted,#8a8a8a);font-weight:600')}>
-                  Pour plus d&apos;impact et d&apos;opportunités.
+                  Pour plus d&apos;impact et d&apos;opportunités
                 </div>
               </div>
             </div>
@@ -601,7 +601,7 @@ export default function HomePage() {
         <div style={{ maxWidth: 1000, margin: '0 auto', textAlign: 'center' }}>
           <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(34px,6vw,64px);letter-spacing:-2px;line-height:1")}>Prêt à commencer ?</h2>
           <p style={css('font-size:clamp(16px,2.2vw,20px);margin:18px auto 32px;max-width:52ch;opacity:.85;line-height:1.5')}>
-            Votre premier bilan est offert. Un conseiller vous accompagne pas à pas.
+            Votre premier bilan est offert. Un conseiller vous accompagne pas à pas
           </p>
           <Link
             href="/deux-seances-gratuites"

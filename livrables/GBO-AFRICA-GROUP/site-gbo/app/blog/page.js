@@ -115,10 +115,10 @@ export default function BlogPage() {
               <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(30px,5.6vw,50px);letter-spacing:-1.5px;line-height:1.05")}>
                 Des idées pour faire
                 <br />
-                <span style={{ color: 'var(--lime,#C6F202)' }}>avancer le sport.</span>
+                <span style={{ color: 'var(--lime,#C6F202)' }}>avancer le sport</span>
               </h1>
               <p style={css('font-size:clamp(15px,1.8vw,17px);color:var(--muted,#8a8a8a);max-width:46ch;margin-top:18px;line-height:1.55')}>
-                Le sport, le bien-être et les initiatives qui font avancer notre manière de bouger, de travailler et de vivre en Afrique.
+                Le sport, le bien-être et les initiatives qui font avancer notre manière de bouger, de travailler et de vivre en Afrique
               </p>
               <div style={css('display:flex;flex-wrap:wrap;gap:14px;margin-top:28px')}>
                 <a
@@ -320,7 +320,7 @@ export default function BlogPage() {
                 Recevez nos meilleurs contenus
               </h2>
               <p style={css('font-size:14.5px;color:var(--muted,#8a8a8a);line-height:1.6')}>
-                Conseils, analyses, actualités et initiatives pour faire avancer le sport en Afrique.
+                Conseils, analyses, actualités et initiatives pour faire avancer le sport en Afrique
               </p>
               <form onSubmit={submitNewsletter} style={css('display:flex;gap:10px;flex-wrap:wrap;margin-top:22px')}>
                 <input
@@ -351,7 +351,7 @@ export default function BlogPage() {
                   <rect x="4" y="10" width="16" height="10" rx="2" />
                   <path d="M8 10V7a4 4 0 018 0v3" />
                 </svg>
-                Pas de spam. Désinscription à tout moment.
+                Pas de spam. Désinscription à tout moment
               </div>
             </div>
           </div>

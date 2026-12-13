@@ -77,47 +77,47 @@ function Icon({ name, size = 20 }) {
 }
 
 const BENEFITS = [
-  { t: 'Une culture du bien-être', d: 'Inscrire le sport dans les habitudes de l’entreprise, comme une pratique régulière plutôt qu’un évènement isolé.', icon: 'heart' },
-  { t: 'Un mouvement accessible', d: 'Donner à chaque collaborateur l’occasion de bouger, dans un cadre encadré et accessible à tous les niveaux.', icon: 'activity' },
-  { t: 'Des moments de détente', d: 'Des séances pour décompresser, travailler la mobilité et relâcher la tension accumulée.', icon: 'clock' },
-  { t: 'Une cohésion renforcée', d: 'Des expériences collectives qui créent des liens au-delà des échanges habituels de bureau.', icon: 'people' },
-  { t: 'Une dynamique d’équipe', d: 'Une énergie qui se propage dans les équipes et nourrit l’engagement au quotidien.', icon: 'bolt' },
+  { t: 'Une culture du bien-être', d: 'Inscrire le sport dans les habitudes de l’entreprise, comme une pratique régulière plutôt qu’un évènement isolé', icon: 'heart' },
+  { t: 'Un mouvement accessible', d: 'Donner à chaque collaborateur l’occasion de bouger, dans un cadre encadré et accessible à tous les niveaux', icon: 'activity' },
+  { t: 'Des moments de détente', d: 'Des séances pour décompresser, travailler la mobilité et relâcher la tension accumulée', icon: 'clock' },
+  { t: 'Une cohésion renforcée', d: 'Des expériences collectives qui créent des liens au-delà des échanges habituels de bureau', icon: 'people' },
+  { t: 'Une dynamique d’équipe', d: 'Une énergie qui se propage dans les équipes et nourrit l’engagement au quotidien', icon: 'bolt' },
 ];
 
 const ACTIVITY_CATEGORIES = [
   {
     t: 'Fitness & cardio',
     list: 'Cardio training, Bodycombat, Zumba, Djembola, Taebo, Tabata, Fitdance…',
-    d: 'Des séances dynamiques pour bouger, développer l’endurance et partager une expérience sportive en groupe.',
+    d: 'Des séances dynamiques pour bouger, développer l’endurance et partager une expérience sportive en groupe',
   },
   {
     t: 'Renforcement & mobilité',
     list: 'Yoga, Pilates, Bodybalance…',
-    d: 'Des exercices ciblés pour développer la force, entretenir les capacités physiques et améliorer la mobilité au quotidien.',
+    d: 'Des exercices ciblés pour développer la force, entretenir les capacités physiques et améliorer la mobilité au quotidien',
   },
 ];
 
 const ADAPTED_FEATURES = [
-  { t: 'Séances collectives', d: 'Des activités réunissant les collaborateurs dans un cadre encadré.', icon: 'people' },
-  { t: 'Sur site', d: 'Des séances organisées dans les locaux de l’entreprise lorsque les conditions le permettent.', icon: 'building' },
-  { t: 'Dans un lieu convenu', d: 'Une autre localisation peut être définie avec GBÔ.', icon: 'pin' },
-  { t: 'Rythme adapté', d: 'Une fréquence et des horaires définis selon les disponibilités de l’entreprise.', icon: 'clock' },
+  { t: 'Séances collectives', d: 'Des activités réunissant les collaborateurs dans un cadre encadré', icon: 'people' },
+  { t: 'Sur site', d: 'Des séances organisées dans les locaux de l’entreprise lorsque les conditions le permettent', icon: 'building' },
+  { t: 'Dans un lieu convenu', d: 'Une autre localisation peut être définie avec GBÔ', icon: 'pin' },
+  { t: 'Rythme adapté', d: 'Une fréquence et des horaires définis selon les disponibilités de l’entreprise', icon: 'clock' },
 ];
 
 const OPERATIONAL_STEPS = [
-  { n: '01', t: 'Analyse du besoin', d: 'Comprendre vos effectifs, vos objectifs, le profil des participants et vos contraintes.' },
-  { n: '02', t: 'Définition du programme', d: 'Choisir les activités, la fréquence, les horaires, le lieu et les modalités d’intervention.' },
-  { n: '03', t: 'Planification et affectation des coachs', d: 'Organiser le calendrier et mobiliser les coachs adaptés aux disciplines retenues.' },
-  { n: '04', t: 'Animation des séances', d: 'Préparer et encadrer les activités sportives collectives.' },
-  { n: '05', t: 'Suivi et bilan', d: 'Suivre la réalisation des séances, recueillir les retours et établir un bilan de période.' },
+  { n: '01', t: 'Analyse du besoin', d: 'Comprendre vos effectifs, vos objectifs, le profil des participants et vos contraintes' },
+  { n: '02', t: 'Définition du programme', d: 'Choisir les activités, la fréquence, les horaires, le lieu et les modalités d’intervention' },
+  { n: '03', t: 'Planification et affectation des coachs', d: 'Organiser le calendrier et mobiliser les coachs adaptés aux disciplines retenues' },
+  { n: '04', t: 'Animation des séances', d: 'Préparer et encadrer les activités sportives collectives' },
+  { n: '05', t: 'Suivi et bilan', d: 'Suivre la réalisation des séances, recueillir les retours et établir un bilan de période' },
 ];
 
 const AUDIENCES = [
-  { t: 'DRH', d: 'Mettre en place une initiative sportive destinée aux collaborateurs.', icon: 'briefcase' },
-  { t: 'Direction générale', d: 'Structurer une démarche de bien-être et de cohésion autour d’une activité concrète.', icon: 'compass' },
-  { t: 'Responsables QHSE', d: 'Organiser des activités physiques adaptées au cadre de l’entreprise.', icon: 'shield' },
-  { t: 'Responsables de site', d: 'Coordonner une activité compatible avec les contraintes opérationnelles.', icon: 'building' },
-  { t: 'Collaborateurs', d: 'Participer à des séances sportives collectives et encadrées.', icon: 'people' },
+  { t: 'DRH', d: 'Mettre en place une initiative sportive destinée aux collaborateurs', icon: 'briefcase' },
+  { t: 'Direction générale', d: 'Structurer une démarche de bien-être et de cohésion autour d’une activité concrète', icon: 'compass' },
+  { t: 'Responsables QHSE', d: 'Organiser des activités physiques adaptées au cadre de l’entreprise', icon: 'shield' },
+  { t: 'Responsables de site', d: 'Coordonner une activité compatible avec les contraintes opérationnelles', icon: 'building' },
+  { t: 'Collaborateurs', d: 'Participer à des séances sportives collectives et encadrées', icon: 'people' },
 ];
 
 const PRICING_TIERS = [
@@ -126,14 +126,14 @@ const PRICING_TIERS = [
     freq: '1 séance / semaine',
     detail: '4 séances par mois',
     price: '120 000',
-    d: 'Pour instaurer une routine sportive régulière et accessible à vos collaborateurs.',
+    d: 'Pour instaurer une routine sportive régulière et accessible à vos collaborateurs',
   },
   {
     name: 'Performance',
     freq: '2 séances / semaine',
     detail: '8 séances par mois',
     price: '228 000',
-    d: 'Pour renforcer la régularité de la pratique et la dynamique collective.',
+    d: 'Pour renforcer la régularité de la pratique et la dynamique collective',
     featured: true,
   },
   {
@@ -141,7 +141,7 @@ const PRICING_TIERS = [
     freq: '3 séances / semaine',
     detail: '12 séances par mois',
     price: '324 000',
-    d: 'Pour une pratique sportive plus soutenue, intégrée à l’organisation de l’entreprise.',
+    d: 'Pour une pratique sportive plus soutenue, intégrée à l’organisation de l’entreprise',
   },
 ];
 
@@ -155,10 +155,10 @@ const INCLUDED_ITEMS = [
 ];
 
 const JOURNEY_STEPS = [
-  { n: '01', t: 'Vous nous présentez votre besoin', d: 'Vous nous communiquez votre effectif, vos objectifs et vos contraintes.' },
-  { n: '02', t: 'Nous étudions votre demande', d: 'Nous définissons le format d’intervention et les activités adaptées.' },
-  { n: '03', t: 'Vous recevez une proposition commerciale', d: 'Nous vous transmettons une offre précisant le programme, les modalités et le budget.' },
-  { n: '04', t: 'Nous lançons les séances', d: 'Après validation, nous préparons et organisons les interventions.' },
+  { n: '01', t: 'Vous nous présentez votre besoin', d: 'Vous nous communiquez votre effectif, vos objectifs et vos contraintes' },
+  { n: '02', t: 'Nous étudions votre demande', d: 'Nous définissons le format d’intervention et les activités adaptées' },
+  { n: '03', t: 'Vous recevez une proposition commerciale', d: 'Nous vous transmettons une offre précisant le programme, les modalités et le budget' },
+  { n: '04', t: 'Nous lançons les séances', d: 'Après validation, nous préparons et organisons les interventions' },
 ];
 
 const CORPORATE_FAQ = [
@@ -279,11 +279,11 @@ export default function CorporatePage() {
         <div style={{ maxWidth: 900, marginLeft: 'clamp(0px,5vw,56px)', position: 'relative' }}>
           <div style={{ ...eyebrow, color: 'var(--lime,#C6F202)' }}>Offres entreprises</div>
           <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,5.5vw,50px);letter-spacing:-1.5px;line-height:1.02;max-width:22ch")}>
-            FAITES DU SPORT UN ATOUT POUR VOTRE ENTREPRISE.
+            FAITES DU SPORT UN ATOUT POUR VOTRE ENTREPRISE
           </h1>
           <p style={css('font-size:clamp(16px,2.2vw,20px);color:rgba(255,255,255,.85);max-width:60ch;margin-top:20px;line-height:1.5')}>
             Des séances de coaching sportif collectives, encadrées par nos coachs et adaptées à votre organisation. Des moments dédiés au
-            mouvement, au bien-être et à la cohésion de vos collaborateurs.
+            mouvement, au bien-être et à la cohésion de vos collaborateurs
           </p>
           <div style={css('display:flex;flex-wrap:wrap;gap:14px;margin-top:32px')}>
             <a
@@ -313,7 +313,7 @@ export default function CorporatePage() {
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
           <div style={eyebrow}>Pourquoi le sport en entreprise ?</div>
           <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,3.8vw,36px);letter-spacing:-1px;margin-bottom:36px;max-width:26ch")}>
-            Des bénéfices concrets pour vos équipes.
+            Des bénéfices concrets pour vos équipes
           </h2>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px')}>
             {BENEFITS.map((b) => (
@@ -340,10 +340,10 @@ export default function CorporatePage() {
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
           <div style={eyebrow}>Nos activités</div>
           <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,3.8vw,36px);letter-spacing:-1px;margin-bottom:16px;max-width:24ch")}>
-            Des activités variées pour faire bouger vos équipes.
+            Des activités variées pour faire bouger vos équipes
           </h2>
           <p style={css('font-size:15px;color:var(--muted,#8a8a8a);line-height:1.6;max-width:70ch;margin-bottom:36px')}>
-            Un encadrement assuré par des coachs sélectionnés, expérimentés et spécialisés dans leurs disciplines.
+            Un encadrement assuré par des coachs sélectionnés, expérimentés et spécialisés dans leurs disciplines
           </p>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;margin-bottom:24px')}>
             {ACTIVITY_CATEGORIES.map((c) => (
@@ -369,7 +369,7 @@ export default function CorporatePage() {
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
           <div style={eyebrow}>Une organisation flexible</div>
           <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,3.8vw,36px);letter-spacing:-1px;margin-bottom:36px")}>
-            Des séances adaptées à votre entreprise.
+            Des séances adaptées à votre entreprise
           </h2>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px')}>
             {ADAPTED_FEATURES.map((f) => (
@@ -400,7 +400,7 @@ export default function CorporatePage() {
           <div style={css('position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,5,.75) 0%,rgba(5,5,5,.15) 55%,rgba(5,5,5,0) 100%)')} />
           <div style={{ position: 'absolute', left: 'clamp(20px,4vw,40px)', top: '50%', transform: 'translateY(-50%)', maxWidth: 340 }}>
             <div style={css("font-family:'Broaven';font-weight:700;font-size:clamp(17px,2.2vw,22px);line-height:1.25")}>
-              Un accompagnement assuré par des coachs certifiés, passionnés et expérimentés.
+              Un accompagnement assuré par des coachs certifiés, passionnés et expérimentés
             </div>
           </div>
         </div>
@@ -415,7 +415,7 @@ export default function CorporatePage() {
               "font-family:'Broaven';font-weight:700;font-size:clamp(24px,3.8vw,36px);letter-spacing:-1px;line-height:1.15;max-width:24ch;margin-bottom:36px"
             )}
           >
-            Nous prenons en charge l’organisation sportive.
+            Nous prenons en charge l’organisation sportive
           </h2>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px')}>
             {OPERATIONAL_STEPS.map((s, i) => (
@@ -438,7 +438,7 @@ export default function CorporatePage() {
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
           <div style={eyebrow}>Nos interlocuteurs</div>
           <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,3.8vw,36px);letter-spacing:-1px;margin-bottom:36px;max-width:28ch")}>
-            Une solution pensée pour les entreprises et leurs collaborateurs.
+            Une solution pensée pour les entreprises et leurs collaborateurs
           </h2>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px')}>
             {AUDIENCES.map((a) => (
@@ -466,7 +466,7 @@ export default function CorporatePage() {
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
           <div style={eyebrow}>Nos offres commerciales</div>
           <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,3.8vw,36px);letter-spacing:-1px;margin-bottom:36px;max-width:28ch")}>
-            Des formules pour intégrer progressivement le sport dans votre entreprise.
+            Des formules pour intégrer progressivement le sport dans votre entreprise
           </h2>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;margin-bottom:28px')}>
             {PRICING_TIERS.map((t) => (
@@ -533,7 +533,7 @@ export default function CorporatePage() {
               "font-family:'Broaven';font-weight:700;font-size:clamp(24px,3.8vw,36px);letter-spacing:-1px;margin-bottom:48px;text-align:center"
             )}
           >
-            Votre projet sportif en 4 étapes.
+            Votre projet sportif en 4 étapes
           </h2>
           <StepTimeline steps={JOURNEY_STEPS} />
         </div>
@@ -569,7 +569,7 @@ export default function CorporatePage() {
             <form onSubmit={submitCompany}>
               <h2 style={css("font-family:'Broaven';font-weight:700;font-size:26px;margin-bottom:6px")}>Demander une proposition commerciale</h2>
               <p style={css('color:var(--muted,#8a8a8a);font-size:14.5px;margin-bottom:24px;line-height:1.5')}>
-                Quelques informations pour comprendre votre organisation et vous proposer un dispositif adapté.
+                Quelques informations pour comprendre votre organisation et vous proposer un dispositif adapté
               </p>
               <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px')}>
                 <label style={{ display: 'block' }}>
@@ -656,7 +656,7 @@ export default function CorporatePage() {
         <div style={{ maxWidth: 820, margin: '0 auto' }}>
           <div style={eyebrow}>FAQ</div>
           <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,3.8vw,36px);letter-spacing:-1px;margin-bottom:36px")}>
-            Vos questions, nos réponses.
+            Vos questions, nos réponses
           </h2>
           <div style={{ display: 'grid', gap: 10 }}>
             {CORPORATE_FAQ.map((f) => (

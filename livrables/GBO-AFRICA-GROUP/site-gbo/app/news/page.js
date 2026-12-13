@@ -103,10 +103,10 @@ export default function NewsPage() {
               <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(30px,5.6vw,50px);letter-spacing:-1.5px;line-height:1.05")}>
                 Ce qui bouge
                 <br />
-                <span style={{ color: 'var(--lime,#C6F202)' }}>chez GBÔ.</span>
+                <span style={{ color: 'var(--lime,#C6F202)' }}>chez GBÔ</span>
               </h1>
               <p style={css('font-size:clamp(15px,1.8vw,17px);color:var(--muted,#8a8a8a);max-width:46ch;margin-top:18px;line-height:1.55')}>
-                Découvrez les dernières actualités, lancements, événements et évolutions de notre écosystème.
+                Découvrez les dernières actualités, lancements, événements et évolutions de notre écosystème
               </p>
               <div style={css('display:flex;flex-wrap:wrap;gap:10px;margin-top:26px')}>
                 {NEWS_CATS.map((c) => (
@@ -137,18 +137,18 @@ export default function NewsPage() {
               />
               <div style={{ position: 'absolute', right: 20, top: 20, textAlign: 'right' }}>
                 <div style={css('font-size:11px;letter-spacing:1.5px;color:rgba(255,255,255,.85);line-height:1.6;font-weight:600')}>
-                  SPORT.
+                  SPORT
                   <br />
-                  BIEN-ÊTRE.
+                  BIEN-ÊTRE
                   <br />
-                  COMMUNAUTÉ.
+                  COMMUNAUTÉ
                   <br />
-                  AFRIQUE.
+                  AFRIQUE
                 </div>
                 <div style={css("font-family:'Broaven';font-weight:700;font-size:clamp(14px,1.8vw,17px);margin-top:16px;color:var(--lime,#C6F202)")}>
                   AVANCER
                   <br />
-                  ENSEMBLE.
+                  ENSEMBLE
                 </div>
               </div>
             </div>
@@ -232,7 +232,7 @@ export default function NewsPage() {
                   'margin-top:28px;padding-top:22px;border-top:1px solid var(--border,rgba(255,255,255,.08));font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted,#8a8a8a);font-weight:600;text-align:right'
                 )}
               >
-                Nous faisons avancer le sport.
+                Nous faisons avancer le sport
               </div>
             </div>
           </div>
@@ -277,10 +277,10 @@ export default function NewsPage() {
             <div>
               <div style={{ ...eyebrow, color: 'var(--lime,#C6F202)', marginBottom: 10 }}>Le journal GBÔ</div>
               <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(20px,3vw,26px);letter-spacing:-.5px;max-width:24ch")}>
-                Des idées pour aller plus loin.
+                Des idées pour aller plus loin
               </h2>
               <p style={css('font-size:14px;color:var(--muted,#8a8a8a);margin-top:10px;max-width:46ch')}>
-                Conseils, analyses et inspirations autour du sport et du bien-être en Afrique.
+                Conseils, analyses et inspirations autour du sport et du bien-être en Afrique
               </p>
             </div>
             <Link

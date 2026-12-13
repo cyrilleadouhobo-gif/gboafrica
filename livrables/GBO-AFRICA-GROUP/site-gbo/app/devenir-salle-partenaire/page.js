@@ -76,7 +76,7 @@ export default function DevenirSallePartenairePage() {
           </h1>
           <p style={css('font-size:clamp(16px,2.2vw,20px);color:var(--muted,#8a8a8a);max-width:58ch;margin-top:20px;line-height:1.5')}>
             Et si votre salle faisait partie de l&apos;écosystème GBÔ ? Nous construisons un réseau de salles partenaires permettant aux acteurs
-            du fitness de développer leur activité, de renforcer leur visibilité et d&apos;accéder à des solutions adaptées à leurs besoins.
+            du fitness de développer leur activité, de renforcer leur visibilité et d&apos;accéder à des solutions adaptées à leurs besoins
           </p>
         </div>
       </section>

@@ -2,7 +2,7 @@ import { pageMetadata } from '../../lib/site.js';
 
 export const metadata = pageMetadata({
   title: 'Actualités — GBÔ AFRICA GROUP',
-  description: 'Les dernières actualités et annonces de GBÔ AFRICA GROUP.',
+  description: 'Les dernières actualités et annonces de GBÔ AFRICA GROUP',
   path: '/news',
 });
 

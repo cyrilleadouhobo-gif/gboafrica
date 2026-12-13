@@ -27,27 +27,27 @@ const PROCESS_STEPS = [
   {
     n: '1',
     title: 'Votre demande est qualifiée',
-    desc: 'Vous indiquez votre objectif, votre commune et vos disponibilités.',
+    desc: 'Vous indiquez votre objectif, votre commune et vos disponibilités',
   },
   {
     n: '2',
     title: 'Un conseiller vous contacte',
-    desc: 'Pour affiner votre besoin et vous proposer un coach sélectionné selon sa compétence et sa zone.',
+    desc: 'Pour affiner votre besoin et vous proposer un coach sélectionné selon sa compétence et sa zone',
   },
   {
     n: '3',
     title: 'Vos deux premières séances sont offertes',
-    desc: 'Un premier rendez-vous avec bilan complet de votre condition physique, sans engagement.',
+    desc: 'Un premier rendez-vous avec bilan complet de votre condition physique, sans engagement',
   },
 ];
 
-const WHY_GBO_INTRO = 'Votre objectif, votre niveau et votre rythme sont pris en compte pour construire un accompagnement réellement adapté.';
-const WHY_GBO_OUTRO = 'Nous vous aidons à trouver la manière de le pratiquer qui correspond vraiment à vos objectifs, à votre rythme et à votre quotidien.';
+const WHY_GBO_INTRO = 'Votre objectif, votre niveau et votre rythme sont pris en compte pour construire un accompagnement réellement adapté';
+const WHY_GBO_OUTRO = 'Nous vous aidons à trouver la manière de le pratiquer qui correspond vraiment à vos objectifs, à votre rythme et à votre quotidien';
 
 const ATOUTS = [
   {
     title: 'Un accompagnement pensé pour vous',
-    desc: 'Nous partons de votre objectif et de votre réalité pour construire un accompagnement qui vous correspond réellement.',
+    desc: 'Nous partons de votre objectif et de votre réalité pour construire un accompagnement qui vous correspond réellement',
     icon: (
       <>
         <circle cx="12" cy="8" r="4" />
@@ -57,7 +57,7 @@ const ATOUTS = [
   },
   {
     title: "Une expertise qui s'adapte",
-    desc: 'Selon votre objectif, GBÔ peut mobiliser différentes compétences et disciplines pour faire évoluer votre accompagnement.',
+    desc: 'Selon votre objectif, GBÔ peut mobiliser différentes compétences et disciplines pour faire évoluer votre accompagnement',
     icon: (
       <>
         <path d="M12 2l9 5-9 5-9-5 9-5z" />
@@ -68,7 +68,7 @@ const ATOUTS = [
   },
   {
     title: 'La liberté de votre cadre',
-    desc: 'À domicile ou en salle, choisissez l’environnement dans lequel vous êtes le plus à l’aise pour pratiquer.',
+    desc: 'À domicile ou en salle, choisissez l’environnement dans lequel vous êtes le plus à l’aise pour pratiquer',
     icon: (
       <>
         <path d="M3 11l9-7 9 7" />
@@ -78,7 +78,7 @@ const ATOUTS = [
   },
   {
     title: 'Un accompagnement dans la durée',
-    desc: "L'objectif n'est pas seulement de vous faire commencer, mais de vous aider à progresser et à inscrire le sport dans votre quotidien.",
+    desc: "L'objectif n'est pas seulement de vous faire commencer, mais de vous aider à progresser et à inscrire le sport dans votre quotidien",
     icon: (
       <>
         <path d="M3 17l6-6 4 4 8-8" />
@@ -209,11 +209,11 @@ export default function DeuxSeancesGratuitesPage() {
                 ● Offre de bienvenue
               </span>
               <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,5vw,46px);letter-spacing:-1.5px;line-height:1.05")}>
-                Trouvez l&apos;accompagnement adapté à votre objectif.
+                Trouvez l&apos;accompagnement adapté à votre objectif
               </h1>
               <p style={css('font-size:clamp(16px,2vw,18px);color:var(--muted,#8a8a8a);margin-top:18px;line-height:1.55;max-width:48ch')}>
                 Complétez vos coordonnées, votre commune et votre objectif. Un conseiller vérifie la disponibilité d&apos;un coach près de chez vous et vous
-                offre deux premières séances, avec un bilan complet.
+                offre deux premières séances, avec un bilan complet
               </p>
               <div style={css('display:flex;flex-wrap:wrap;gap:10px;margin-top:30px')}>
                 {TRUST_BADGES.map((b) => (
@@ -391,7 +391,7 @@ export default function DeuxSeancesGratuitesPage() {
         <div style={{ maxWidth: 1080, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: 36 }}>
             <div style={css('font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--lime,#C6F202);font-weight:600;margin-bottom:10px')}>Comment ça marche</div>
-            <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,4vw,36px);letter-spacing:-1px")}>Trois étapes, sans engagement.</h2>
+            <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,4vw,36px);letter-spacing:-1px")}>Trois étapes, sans engagement</h2>
           </div>
           <div style={css('display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px')}>
             {PROCESS_STEPS.map((s, i) => (
@@ -448,7 +448,7 @@ export default function DeuxSeancesGratuitesPage() {
         <div style={{ maxWidth: 820, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: 36 }}>
             <div style={css('font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--lime,#C6F202);font-weight:600;margin-bottom:10px')}>FAQ</div>
-            <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,4vw,36px);letter-spacing:-1px")}>Questions fréquentes.</h2>
+            <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(24px,4vw,36px);letter-spacing:-1px")}>Questions fréquentes</h2>
           </div>
           <div style={{ display: 'grid', gap: 10 }}>
             {FAQ.map((f) => (
@@ -464,9 +464,9 @@ export default function DeuxSeancesGratuitesPage() {
       <Reveal as="section" style={css('padding:clamp(56px,9vw,100px) clamp(20px,5vw,64px);background:var(--lime,#C6F202);color:#000;text-align:center')}>
         <div style={{ maxWidth: 640, margin: '0 auto' }}>
           <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,4.5vw,42px);letter-spacing:-1.5px;line-height:1.05;margin-bottom:16px")}>
-            Vos deux premières séances, offertes.
+            Vos deux premières séances, offertes
           </h2>
-          <p style={css('font-size:16px;font-weight:600;margin-bottom:28px;opacity:.85')}>Deux minutes pour transmettre votre demande. Sans engagement.</p>
+          <p style={css('font-size:16px;font-weight:600;margin-bottom:28px;opacity:.85')}>Deux minutes pour transmettre votre demande. Sans engagement</p>
           <a href="#formulaire" style={css('display:inline-block;padding:17px 32px;border-radius:12px;background:#000;color:#fff;font-weight:700;font-size:16px')}>
             Demander mon accompagnement →
           </a>

@@ -6,7 +6,7 @@ import { pageMetadata } from '../../lib/site.js';
 
 export const metadata = pageMetadata({
   title: 'FAQ — GBÔ AFRICA GROUP',
-  description: "Les réponses aux questions fréquentes sur l'accompagnement GBÔ, le coaching, le Club et les paiements.",
+  description: "Les réponses aux questions fréquentes sur l'accompagnement GBÔ, le coaching, le Club et les paiements",
   path: '/faq',
 });
 
@@ -18,7 +18,7 @@ export default function FaqPage() {
       <div style={{ position: 'relative' }}>
         <GlowBlobs compact />
         <div style={{ position: 'relative' }}>
-          <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,6vw,50px);letter-spacing:-1.5px;margin-bottom:40px")}>Questions fréquentes.</h1>
+          <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,6vw,50px);letter-spacing:-1.5px;margin-bottom:40px")}>Questions fréquentes</h1>
         </div>
       </div>
       <div data-article-grid="">
@@ -52,7 +52,7 @@ export default function FaqPage() {
           </div>
           <div style={css('padding:22px;border-radius:16px;border:1px solid var(--border,rgba(255,255,255,.1));background:var(--glass,rgba(255,255,255,.03))')}>
             <div style={css("font-family:'Broaven';font-weight:700;font-size:16px;margin-bottom:8px")}>Une autre question ?</div>
-            <div style={css('font-size:13px;color:var(--muted,#8a8a8a);line-height:1.5;margin-bottom:16px')}>Écrivez-nous, on vous répond directement.</div>
+            <div style={css('font-size:13px;color:var(--muted,#8a8a8a);line-height:1.5;margin-bottom:16px')}>Écrivez-nous, on vous répond directement</div>
             <a
               href="/contact"
               className="btn-cta"

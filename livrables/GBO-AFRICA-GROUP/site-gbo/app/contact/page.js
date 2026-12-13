@@ -45,9 +45,9 @@ export default function ContactPage() {
       <section style={css('position:relative;padding:clamp(80px,10vw,120px) clamp(20px,5vw,64px) clamp(56px,8vw,90px)')}>
         <GlowBlobs compact />
         <div style={{ maxWidth: 700, margin: '0 auto', position: 'relative' }}>
-          <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,6vw,50px);letter-spacing:-1.5px;margin-bottom:16px")}>Parlons de vos objectifs.</h1>
+          <h1 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(28px,6vw,50px);letter-spacing:-1.5px;margin-bottom:16px")}>Parlons de vos objectifs</h1>
           <p style={css('font-size:clamp(15px,1.8vw,17px);color:var(--muted,#8a8a8a);line-height:1.55')}>
-            Une question, un projet, une demande spécifique ? Écrivez-nous ou contactez-nous directement sur WhatsApp, un conseiller vous répond rapidement.
+            Une question, un projet, une demande spécifique ? Écrivez-nous ou contactez-nous directement sur WhatsApp, un conseiller vous répond rapidement
           </p>
         </div>
       </section>

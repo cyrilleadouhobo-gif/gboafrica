@@ -94,7 +94,7 @@ export default async function NewsDetailPage({ params }) {
             >
               <div>
                 <div style={css("font-family:'Broaven';font-weight:700;font-size:19px;margin-bottom:6px")}>Prochaine étape</div>
-                <div style={css('font-size:14px;color:var(--muted,#8a8a8a)')}>Cette actualité en une action.</div>
+                <div style={css('font-size:14px;color:var(--muted,#8a8a8a)')}>Cette actualité en une action</div>
               </div>
               <Link
                 href={item.cta.href}
@@ -147,7 +147,7 @@ export default async function NewsDetailPage({ params }) {
       <div style={css('padding:22px;border-radius:16px;border:1px solid var(--border,rgba(255,255,255,.1));background:var(--glass,rgba(255,255,255,.03))')}>
         <div style={css("font-family:'Broaven';font-weight:700;font-size:16px;margin-bottom:8px")}>Restons en contact</div>
         <div style={css('font-size:13px;color:var(--muted,#8a8a8a);line-height:1.5;margin-bottom:16px')}>
-          Suivez l&apos;actualité de l&apos;écosystème GBÔ et ses prochaines étapes.
+          Suivez l&apos;actualité de l&apos;écosystème GBÔ et ses prochaines étapes
         </div>
         <Link
           href="/news"

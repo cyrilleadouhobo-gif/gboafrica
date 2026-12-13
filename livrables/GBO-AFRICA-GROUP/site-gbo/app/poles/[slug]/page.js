@@ -162,7 +162,7 @@ export default function PolePage({ params }) {
                 </span>
                 <div>
                   <div style={{ fontWeight: 700, fontSize: 13.5, color: '#fff' }}>E-Gym</div>
-                  <div style={{ fontSize: 11.5, color: 'rgba(255,255,255,.7)' }}>La gestion de votre salle en toute simplicité.</div>
+                  <div style={{ fontSize: 11.5, color: 'rgba(255,255,255,.7)' }}>La gestion de votre salle en toute simplicité</div>
                 </div>
               </div>
             </div>
@@ -171,10 +171,10 @@ export default function PolePage({ params }) {
                 Solution pour les salles
               </div>
               <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(26px,4.5vw,42px);letter-spacing:-1px;line-height:1.1;margin-bottom:16px")}>
-                Gérer votre salle <span style={{ color: 'var(--lime,#C6F202)' }}>plus simplement.</span>
+                Gérer votre salle <span style={{ color: 'var(--lime,#C6F202)' }}>plus simplement</span>
               </h2>
               <p style={css('font-size:15.5px;color:var(--muted,#8a8a8a);line-height:1.6;margin-bottom:24px')}>
-                E-Gym est une solution digitale complète conçue pour simplifier, centraliser et piloter votre activité.
+                E-Gym est une solution digitale complète conçue pour simplifier, centraliser et piloter votre activité
               </p>
               <div style={css('display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px')}>
                 <Link
