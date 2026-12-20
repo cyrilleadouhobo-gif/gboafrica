@@ -512,6 +512,7 @@ export const NEWS_CAT_PHOTO = {
 // pole : clé de filtre (correspond aux pôles de data/poles.js + 'groupe' pour les postes
 // transverses non rattachés à un pôle en particulier). icon : voir JOB_ICONS (app/careers/page.js).
 export const JOBS = [
+  { t: 'Commercial', pole: 'groupe', loc: 'Abidjan', mode: 'Terrain · Temps plein', icon: 'chart' },
   { t: 'Coach sportif certifié', pole: 'fitness', loc: 'Abidjan', mode: 'Terrain · Réseau partenaire', icon: 'person' },
   { t: 'Conseiller relation client', pole: 'groupe', loc: 'Plateau', mode: 'Bureau · Temps partiel', icon: 'headset' },
   { t: 'Community manager', pole: 'groupe', loc: 'Abidjan', mode: 'Hybride · Temps partiel', icon: 'megaphone' },
@@ -520,7 +521,6 @@ export const JOBS = [
   { t: 'Développeur Full-Stack', pole: 'technology', loc: 'Abidjan', mode: 'Hybride · Temps partiel', icon: 'laptop' },
   { t: 'Développeur Back-end', pole: 'technology', loc: 'Abidjan', mode: 'Hybride · Temps partiel', icon: 'laptop' },
   { t: 'Développeur Front-end', pole: 'technology', loc: 'Abidjan', mode: 'Hybride · Temps partiel', icon: 'laptop' },
-  { t: 'Commercial / Business Developer', pole: 'groupe', loc: 'Abidjan', mode: 'Terrain · Temps partiel', icon: 'chart' },
 ];
 
 export const GYM_ECOSYSTEM_ADVANTAGES = [
