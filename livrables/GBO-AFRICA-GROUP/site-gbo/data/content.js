@@ -518,9 +518,9 @@ export const JOBS = [
   { t: 'Community manager', pole: 'groupe', loc: 'Abidjan', mode: 'Hybride · Temps partiel', icon: 'megaphone' },
   { t: 'Chargé de partenariats & sponsoring', pole: 'events', loc: 'Abidjan', mode: 'Hybride · Temps partiel', icon: 'handshake' },
   { t: 'Formateur Musculation & Fitness', pole: 'academy', loc: 'Abidjan', mode: 'Terrain · Temps partiel', icon: 'graduation' },
-  { t: 'Développeur Full-Stack', pole: 'technology', loc: 'Abidjan', mode: 'Hybride · Temps partiel', icon: 'laptop' },
-  { t: 'Développeur Back-end', pole: 'technology', loc: 'Abidjan', mode: 'Hybride · Temps partiel', icon: 'laptop' },
-  { t: 'Développeur Front-end', pole: 'technology', loc: 'Abidjan', mode: 'Hybride · Temps partiel', icon: 'laptop' },
+  { t: 'Développeur Full-Stack', pole: 'technology', loc: 'Abidjan', mode: 'Bureau · Temps partiel', icon: 'laptop' },
+  { t: 'Développeur Back-end', pole: 'technology', loc: 'Abidjan', mode: 'Bureau · Temps partiel', icon: 'laptop' },
+  { t: 'Développeur Front-end', pole: 'technology', loc: 'Abidjan', mode: 'Bureau · Temps partiel', icon: 'laptop' },
 ];
 
 export const GYM_ECOSYSTEM_ADVANTAGES = [
