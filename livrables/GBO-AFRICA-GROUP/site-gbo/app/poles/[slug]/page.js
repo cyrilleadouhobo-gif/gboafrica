@@ -142,6 +142,84 @@ export default function PolePage({ params }) {
         </div>
       </section>
 
+      {!detail.externalUrl && (
+        <Reveal as="section" style={css('padding:clamp(32px,5vw,56px) clamp(20px,5vw,64px) clamp(56px,9vw,110px)')}>
+          <div
+            style={css(
+              'max-width:1200px;margin:0 auto;padding:clamp(26px,4vw,40px);border-radius:24px;border:1px solid var(--border,rgba(255,255,255,.1));background:var(--surface,#0c0c0c);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:clamp(20px,3vw,36px);align-items:center'
+            )}
+          >
+            <div>
+              <h2 style={css("font-family:'Broaven';font-weight:700;font-size:clamp(22px,2.6vw,30px);letter-spacing:-1px;line-height:1.05")}>
+                BIENTÔT
+                <br />
+                DISPONIBLE
+              </h2>
+              <span style={{ display: 'inline-block', width: 26, height: 3, background: '#C6F202', marginTop: 12 }} />
+            </div>
+            <p style={css('font-size:14.5px;color:var(--muted,#8a8a8a);line-height:1.6')}>
+              Soyez informé dès le lancement. Laissez-nous vos coordonnées et nous vous préviendrons
+            </p>
+            {done ? (
+              <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+                <div
+                  style={css(
+                    'width:40px;height:40px;flex:0 0 auto;border-radius:50%;background:var(--lime,#C6F202);color:#000;display:flex;align-items:center;justify-content:center'
+                  )}
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
+                    <path d="M5 12l5 5L20 6" />
+                  </svg>
+                </div>
+                <span style={css('font-size:14px;color:var(--muted,#8a8a8a);line-height:1.4')}>
+                  Vous êtes sur la liste ! Vous serez notifié en priorité à l&apos;ouverture de {detail.name}
+                </span>
+              </div>
+            ) : (
+              <form onSubmit={submitWaitlist} style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <input
+                  required
+                  name="name"
+                  placeholder="Nom et prénom"
+                  style={css(
+                    'padding:13px 14px;border-radius:10px;border:1px solid var(--border,rgba(255,255,255,.16));background:var(--inputbg,rgba(255,255,255,.04));color:var(--fg,#fff);font-size:14px'
+                  )}
+                />
+                <input
+                  required
+                  type="email"
+                  name="email"
+                  placeholder="E-mail"
+                  style={css(
+                    'padding:13px 14px;border-radius:10px;border:1px solid var(--border,rgba(255,255,255,.16));background:var(--inputbg,rgba(255,255,255,.04));color:var(--fg,#fff);font-size:14px'
+                  )}
+                />
+                <input
+                  name="phone"
+                  type="tel"
+                  placeholder="Téléphone"
+                  style={css(
+                    'padding:13px 14px;border-radius:10px;border:1px solid var(--border,rgba(255,255,255,.16));background:var(--inputbg,rgba(255,255,255,.04));color:var(--fg,#fff);font-size:14px'
+                  )}
+                />
+                <Honeypot />
+                {errorMsg && <div style={{ fontSize: 12.5, color: '#f87171', fontWeight: 600 }}>{errorMsg}</div>}
+                <button
+                  type="submit"
+                  disabled={submitting}
+                  className="btn-cta"
+                  style={css(
+                    `padding:13px;border-radius:10px;background:var(--lime,#C6F202);color:#000;font-weight:700;font-size:14.5px;opacity:${submitting ? 0.6 : 1}`
+                  )}
+                >
+                  {submitting ? '…' : 'Me prévenir →'}
+                </button>
+              </form>
+            )}
+          </div>
+        </Reveal>
+      )}
+
       {slug === 'technology' && (
         <Reveal as="section" style={css('padding:clamp(44px,7vw,72px) clamp(20px,5vw,64px) clamp(56px,9vw,110px)')}>
           <div
