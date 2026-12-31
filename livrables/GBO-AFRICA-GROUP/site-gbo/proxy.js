@@ -67,11 +67,17 @@ export function proxy(request) {
 
   const isDev = process.env.NODE_ENV !== 'production';
 
-  // Next.js dev mode compiles with eval()-based source maps for Fast Refresh — blocking
-  // 'unsafe-eval' breaks hydration entirely in dev (not just HMR). This is a real gap
-  // between dev and prod CSP that's well documented for Next.js; the strict, eval-free
-  // policy below is what actually ships in production.
-  const scriptSrc = isDev ? `script-src 'self' 'unsafe-eval' 'nonce-${nonce}' 'strict-dynamic'` : `script-src 'self' 'nonce-${nonce}' 'strict-dynamic'`;
+  // La CSP nonce + 'strict-dynamic' nécessite que Next.js propage automatiquement le même
+  // nonce à TOUS ses propres scripts (framework, chunks Turbopack, scripts de hydration
+  // internes). Constaté en prod le 31/12/2026 : cette propagation ne se fait pas sur ce
+  // build Turbopack — aucun script Next.js ne recevait le nonce, donc le navigateur
+  // bloquait tout le JS et le site entier restait figé (seul le hero, statique,
+  // s'affichait). Repasse sur l'approche "sans nonce" documentée par Next.js
+  // (node_modules/next/dist/docs/01-app/02-guides/content-security-policy.md, section
+  // "Without Nonces") : 'self' couvre les scripts same-origin, 'unsafe-inline' couvre les
+  // scripts inline générés par Next (ignoré par les navigateurs seulement si un nonce est
+  // aussi présent dans la directive, ce qui n'est plus le cas ici).
+  const scriptSrc = isDev ? "script-src 'self' 'unsafe-eval' 'unsafe-inline'" : "script-src 'self' 'unsafe-inline'";
 
   const csp = [
     "default-src 'self'",
