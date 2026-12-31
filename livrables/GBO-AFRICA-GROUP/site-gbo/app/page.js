@@ -59,7 +59,7 @@ const HOME_POLES = [
     accent: 'EVENTS',
     desc: "Conception, organisation et animation d'événements sportifs et d'expériences de marque",
     href: '/poles/events',
-    photo: 'https://images.pexels.com/photos/30278406/pexels-photo-30278406.jpeg?auto=compress&cs=tinysrgb&w=800',
+    photo: '/images/poles/events-card.jpeg',
   },
   {
     accent: 'TECHNOLOGY',

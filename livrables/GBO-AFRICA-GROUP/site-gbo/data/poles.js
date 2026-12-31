@@ -103,7 +103,9 @@ export const POLE_DETAIL = {
     headline: ['DES EXPÉRIENCES QUI', 'RASSEMBLENT ET FONT', 'AVANCER LE SPORT'],
     heroText:
       'GBÔ Events conçoit et organise des événements sportifs, des challenges et des expériences qui rassemblent les communautés et valorisent la pratique sportive en Afrique',
-    photo: 'https://images.pexels.com/photos/30278406/pexels-photo-30278406.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    // Même photo que la vignette d'accueil (HOME_POLES dans app/page.js) — cohérence entre
+    // la carte et le hero du pôle.
+    photo: '/images/poles/events-card.jpeg',
     features: [
       { label: 'Événements sportifs', icon: ICONS.calendar },
       { label: 'Communautés et challenges', icon: ICONS.people },
