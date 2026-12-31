@@ -65,7 +65,7 @@ const HOME_POLES = [
     accent: 'TECHNOLOGY',
     desc: 'Digitalisation et solutions connectées pour le sport',
     href: '/poles/technology',
-    photo: '/images/images-site-GBÔ/GBÔ_tech.jpg',
+    photo: '/images/poles/technology-card.jpg',
   },
 ];
 

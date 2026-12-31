@@ -120,7 +120,7 @@ export const POLE_DETAIL = {
       "GBÔ Technology est la division technologique de GBÔ Africa Group. Elle est exclusivement spécialisée dans le développement de solutions digitales, dans les technologies et l'innovation appliquées au secteur sportif",
     // Même photo que la vignette d'accueil (HOME_POLES dans app/page.js) — cohérence entre
     // la carte et le hero du pôle.
-    photo: '/images/images-site-GBÔ/GBÔ_tech.jpg',
+    photo: '/images/poles/technology-card.jpg',
     // Pôle déjà opérationnel (E-Gym existe en réel) — pointe vers l'app plutôt que vers le
     // formulaire liste d'attente, voir le traitement conditionnel dans app/poles/[slug]/page.js.
     externalUrl: 'https://saas-egym.vercel.app/',

@@ -5,11 +5,12 @@ import Link from 'next/link';
 import { css } from '../lib/css.js';
 
 const CONSENT_KEY = 'gbo_cookie_consent';
+const CONSENT_EVENT = 'gbo-cookie-consent-changed';
 
 // The site sets exactly one cookie today (gbo_session, strictly necessary — admin auth,
-// httpOnly). Strictly-necessary cookies don't legally require consent, but we show this
-// banner anyway so the mechanism (and the localStorage consent flag future analytics/
-// marketing scripts should check before loading) is in place ahead of time.
+// httpOnly). Strictly-necessary cookies don't legally require consent. The only other
+// tracking is Vercel Web Analytics (sans cookie, mesure agrégée), chargé uniquement après
+// "Accepter" ici — voir components/AnalyticsGate.js, qui écoute CONSENT_EVENT.
 export default function CookieBanner() {
   const [visible, setVisible] = useState(false);
 
@@ -25,6 +26,7 @@ export default function CookieBanner() {
     try {
       localStorage.setItem(CONSENT_KEY, value);
     } catch {}
+    window.dispatchEvent(new Event(CONSENT_EVENT));
     setVisible(false);
   };
 
@@ -44,8 +46,9 @@ export default function CookieBanner() {
         )}
       >
         <p style={css('flex:1;min-width:220px;font-size:13.5px;line-height:1.5;color:var(--muted,#8a8a8a);margin:0')}>
-          Nous utilisons uniquement des cookies strictement nécessaires au fonctionnement du site (connexion à
-          l&apos;espace admin). Aucun cookie de mesure d&apos;audience ou publicitaire n&apos;est déposé à ce jour.{' '}
+          Nous utilisons des cookies strictement nécessaires au fonctionnement du site (connexion à l&apos;espace
+          admin), et, uniquement avec votre accord, un outil de mesure d&apos;audience anonyme et sans cookie pour
+          améliorer le site.{' '}
           <Link href="/legal/privacy" style={{ color: 'var(--lime,#C6F202)' }}>
             En savoir plus
           </Link>

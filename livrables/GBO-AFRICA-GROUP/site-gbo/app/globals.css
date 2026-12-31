@@ -524,8 +524,10 @@ select {
 
 /* CTA "Parlons de votre besoin" (mise-a-disposition-de-personnel) : 3 colonnes (texte /
    bouton centré / points forts) tant qu'il y a la place, empilées verticalement (texte,
-   puis bouton, puis points forts) sous 760px. */
-@media (max-width: 760px) {
+   puis bouton, puis points forts) sous 800px — la grille à 3 colonnes débordait encore de
+   quelques pixels à 768px (largeur tablette standard), donc le seuil précédent (760px)
+   était trop bas. */
+@media (max-width: 800px) {
   [data-personnelcta] {
     grid-template-columns: 1fr !important;
     text-align: center;

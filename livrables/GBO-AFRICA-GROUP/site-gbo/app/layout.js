@@ -1,11 +1,11 @@
 import { headers } from 'next/headers';
-import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 import { AppDataProvider } from '../context/AppData.js';
 import Header from '../components/Header.js';
 import Footer from '../components/Footer.js';
 import Toast from '../components/Toast.js';
 import CookieBanner from '../components/CookieBanner.js';
+import AnalyticsGate from '../components/AnalyticsGate.js';
 import { SITE_URL, SITE_NAME } from '../lib/site.js';
 
 // Le H1 de la home ("Nous faisons avancer le sport.") est un slogan de marque, volontairement
@@ -71,7 +71,7 @@ export default async function RootLayout({ children }) {
           {!isBackOffice && <Footer />}
           <Toast />
           <CookieBanner />
-          <Analytics />
+          <AnalyticsGate />
         </AppDataProvider>
       </body>
     </html>
